@@ -15,7 +15,8 @@ gradle clean build
 # Use this block to run locally, for testing if needed
 spark-submit \
   --class chargewise.app.Main \
-  --master local[*] \
+  --master "local[*]" \
+  --driver-memory 4g \
   build/libs/chargewise.jar
 
 # Temporary code to check output

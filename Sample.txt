@@ -1,0 +1,2 @@
+Size of dataset: 1000
+DCFC stations fetched from NREL: 462

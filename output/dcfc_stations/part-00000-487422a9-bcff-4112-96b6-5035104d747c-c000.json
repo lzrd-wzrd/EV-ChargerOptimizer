@@ -1,0 +1,462 @@
+{"station_id":38522,"name":"Denver International Airport - Canopy Airport Parking","status":"E","lat":39.843886,"lon":-104.771138,"street":"8100 Tower Rd","city":"Commerce City","state":"CO","zip":"80022","dc_fast_ports":1}
+{"station_id":46520,"name":"Tynan's Nissan","status":"E","lat":39.70234,"lon":-104.86539,"street":"780 S Havana St","city":"Aurora","state":"CO","zip":"80012","dc_fast_ports":1}
+{"station_id":46522,"name":"Boulder Nissan","status":"E","lat":40.025019,"lon":-105.258915,"street":"2285 28th St","city":"Boulder","state":"CO","zip":"80301","dc_fast_ports":1}
+{"station_id":46524,"name":"Larry H Miller Nissan - Arapahoe","status":"E","lat":39.59426,"lon":-104.87253,"street":"10030 E Arapahoe Rd","city":"Centennial","state":"CO","zip":"80112","dc_fast_ports":1}
+{"station_id":46526,"name":"South Colorado Springs Nissan","status":"E","lat":38.81236,"lon":-104.75642,"street":"1333 S Academy Blvd","city":"Colorado Springs","state":"CO","zip":"80916","dc_fast_ports":1}
+{"station_id":46528,"name":"Woodmen Nissan","status":"E","lat":38.93113,"lon":-104.81125,"street":"6840 Vincent Dr","city":"Colorado Springs","state":"CO","zip":"80918","dc_fast_ports":1}
+{"station_id":46537,"name":"Greeley Nissan","status":"E","lat":40.39443,"lon":-104.736034,"street":"2625 35th Ave","city":"Greeley","state":"CO","zip":"80634","dc_fast_ports":1}
+{"station_id":46543,"name":"Valley Nissan","status":"E","lat":40.151989,"lon":-105.108644,"street":"1005 Ken Pratt Blvd","city":"Longmont","state":"CO","zip":"80501","dc_fast_ports":1}
+{"station_id":46545,"name":"Dave Solon Nissan","status":"E","lat":38.312144,"lon":-104.640891,"street":"2525 W US Highway 50","city":"Pueblo","state":"CO","zip":"81008","dc_fast_ports":1}
+{"station_id":63364,"name":"Larry H Miller Nissan","status":"E","lat":39.560813,"lon":-105.004869,"street":"1320 Plum Valley Ln","city":"Highlands Ranch","state":"CO","zip":"80129","dc_fast_ports":1}
+{"station_id":63407,"name":"Larry H Miller Nissan - 104","status":"E","lat":39.88372,"lon":-105.01581,"street":"2400 W 104th Ave","city":"Denver","state":"CO","zip":"80234","dc_fast_ports":1}
+{"station_id":64699,"name":"Eagle County","status":"E","lat":39.652053,"lon":-106.827821,"street":"500 Broadway St","city":"Eagle","state":"CO","zip":"81631","dc_fast_ports":1}
+{"station_id":99432,"name":"Mesa County Public Library","status":"E","lat":39.07167,"lon":-108.563984,"street":"502 Ouray Ave","city":"Grand Junction","state":"CO","zip":"81501","dc_fast_ports":1}
+{"station_id":102078,"name":"Inn at Aspen - Tesla Supercharger","status":"E","lat":39.204837,"lon":-106.858507,"street":"38750 Highway 82","city":"Aspen","state":"CO","zip":"81611","dc_fast_ports":8}
+{"station_id":102079,"name":"Twenty Ninth Street - Tesla Supercharger","status":"E","lat":40.020289,"lon":-105.257022,"street":"1710 29th Street","city":"Boulder","state":"CO","zip":"80301","dc_fast_ports":10}
+{"station_id":102081,"name":"Cascade Parking Garage - Tesla Supercharger","status":"E","lat":38.837573,"lon":-104.824889,"street":"215 North Cascade Avenue","city":"Colorado Springs","state":"CO","zip":"80903","dc_fast_ports":8}
+{"station_id":102082,"name":"Hampton Inn & Suites - Tesla Supercharger","status":"E","lat":39.77512,"lon":-104.794648,"street":"4310 Airport Way","city":"Denver","state":"CO","zip":"80239","dc_fast_ports":10}
+{"station_id":102083,"name":"The Stanley Hotel - Tesla Supercharger","status":"E","lat":40.38382,"lon":-105.519754,"street":"333 Wonderview Avenue","city":"Estes Park","state":"CO","zip":"80517","dc_fast_ports":7}
+{"station_id":102084,"name":"Residence Inn Glenwood Springs - Tesla Supercharger","status":"E","lat":39.552676,"lon":-107.340171,"street":"125 Wulfsohn Road","city":"Glenwood Springs","state":"CO","zip":"81601","dc_fast_ports":6}
+{"station_id":102086,"name":"Arby's - Tesla Supercharger","status":"E","lat":39.268975,"lon":-103.708626,"street":"2221 6th St.","city":"Limon","state":"CO","zip":"80828","dc_fast_ports":14}
+{"station_id":102087,"name":"Park Meadows - Tesla Supercharger","status":"E","lat":39.562731,"lon":-104.873454,"street":"8401 Park Meadows Center Drive","city":"Lone Tree","state":"CO","zip":"80124","dc_fast_ports":10}
+{"station_id":102088,"name":"Embassy Suites by Hilton Loveland Hotel, Spa & Conference Center - Tesla Supercharger","status":"E","lat":40.441566,"lon":-104.991324,"street":"4705 Clydesdale Parkway","city":"Loveland","state":"CO","zip":"80538","dc_fast_ports":10}
+{"station_id":102090,"name":"Outlets At Silverthorne - Tesla Supercharger","status":"E","lat":39.631467,"lon":-106.070818,"street":"246-V Rainbow Dr","city":"Silverthorne","state":"CO","zip":"80498","dc_fast_ports":12}
+{"station_id":102091,"name":"Trinidad Fuel Stop - Tesla Supercharger","status":"E","lat":37.134167,"lon":-104.519352,"street":"9960 Santa Fe Trail","city":"Trinidad","state":"CO","zip":"81082","dc_fast_ports":9}
+{"station_id":116918,"name":"San Luis Valley Rural Electric Cooperative","status":"E","lat":37.594519,"lon":-106.206342,"street":"3625 US Highway 160 W","city":"Monte Vista","state":"CO","zip":"81144","dc_fast_ports":1}
+{"station_id":118890,"name":"STOP N SAVE 723 HORIZON DC1","status":"E","lat":39.109635,"lon":-108.542347,"street":"723 Horizon Dr","city":"Grand Junction","state":"CO","zip":"81506","dc_fast_ports":1}
+{"station_id":121684,"name":"SDCEA SOUTH MAIN L3","status":"E","lat":38.841663,"lon":-106.120105,"street":"912 South Main Street","city":"Buena Vista","state":"CO","zip":"81211","dc_fast_ports":1}
+{"station_id":121763,"name":"Walmart 5049 Littleton","status":"E","lat":39.60833,"lon":-105.1489,"street":"13420 W. Coal Mine Ave.","city":"Littleton","state":"CO","zip":"80127","dc_fast_ports":3}
+{"station_id":121770,"name":"Sam's Club 6360","status":"E","lat":39.08244,"lon":-108.58333,"street":"1040 Independent Ave.","city":"Grand Junction","state":"CO","zip":"81505","dc_fast_ports":4}
+{"station_id":121777,"name":"Sam's Club 8272 (Fountain, CO)","status":"E","lat":38.76909,"lon":-104.78309,"street":"4385 Venetucci Blvd.","city":"Fountain","state":"CO","zip":"80906","dc_fast_ports":6}
+{"station_id":121792,"name":"Walmart 962 - Trinidad, CO","status":"E","lat":37.13771,"lon":-104.52232,"street":"2921 Toupal Drive","city":"Trinidad","state":"CO","zip":"81082","dc_fast_ports":4}
+{"station_id":122271,"name":"High Valley Center - Tesla Supercharger","status":"E","lat":38.511445,"lon":-106.076212,"street":"6250 US Highway 285","city":"Poncha Springs","state":"CO","zip":"81242","dc_fast_ports":8}
+{"station_id":122293,"name":"Mesa Mall - Tesla Supercharger","status":"E","lat":39.090758,"lon":-108.604325,"street":"2424 U.S-6","city":"Grand Junction","state":"CO","zip":"81505","dc_fast_ports":6}
+{"station_id":122334,"name":"Tomahawk Brush Travel Stop - Tesla Supercharger","status":"E","lat":40.270918,"lon":-103.622026,"street":"1156 CO-71","city":"Brush","state":"CO","zip":"80723","dc_fast_ports":8}
+{"station_id":123453,"name":"City of Delta","status":"E","lat":38.743459,"lon":-108.07156,"street":"111 West 3rd St","city":"Delta","state":"CO","zip":"81416","dc_fast_ports":1}
+{"station_id":123686,"name":"Sam's Club 6549 - Pueblo, CO","status":"E","lat":38.31936,"lon":-104.61318,"street":"412 Eagleridge Blvd.","city":"Pueblo","state":"CO","zip":"81008","dc_fast_ports":4}
+{"station_id":143148,"name":"THUNDER MTN H-D DCFAST HOG","status":"E","lat":40.438036,"lon":-104.994108,"street":"4250 Byrd Dr","city":"Loveland","state":"CO","zip":"80538","dc_fast_ports":1}
+{"station_id":143259,"name":"ECG EAGLE PNR DC 1","status":"E","lat":39.659076,"lon":-106.827823,"street":"112 Fairgrounds Rd","city":"Eagle","state":"CO","zip":"81631","dc_fast_ports":1}
+{"station_id":145146,"name":"UNITED POWER COAL CREEK 1","status":"E","lat":39.919346,"lon":-105.360886,"street":"5 Gross Dam Rd","city":"Golden","state":"CO","zip":"80403","dc_fast_ports":1}
+{"station_id":145240,"name":"Town of Paonia - Parking","status":"E","lat":38.868257,"lon":-107.599484,"street":"236 Main Ave","city":"Paonia","state":"CO","zip":"81428","dc_fast_ports":1}
+{"station_id":146646,"name":"Target T2029 - Glenwood Springs, CO","status":"E","lat":39.55613,"lon":-107.34483,"street":"110 W. Meadows Dr.","city":"Glenwood Springs","state":"CO","zip":"81601","dc_fast_ports":4}
+{"station_id":152119,"name":"Target T2225","status":"E","lat":39.74583,"lon":-105.0548,"street":"1985 Sheridan Blvd.","city":"Edgewater","state":"CO","zip":"80214","dc_fast_ports":6}
+{"station_id":153788,"name":"Kum & Go - Tesla Supercharger","status":"E","lat":39.741617,"lon":-105.518293,"street":"1319 Miner Street","city":"Idaho Springs","state":"CO","zip":"80452","dc_fast_ports":8}
+{"station_id":154439,"name":"Kum & Go #321 - Tesla Supercharger","status":"E","lat":39.914837,"lon":-104.986563,"street":"237 East 120th Avenue","city":"Thornton","state":"CO","zip":"80233","dc_fast_ports":8}
+{"station_id":155168,"name":"Colorado Mills - Tesla Supercharger","status":"E","lat":39.733802,"lon":-105.154111,"street":"14500 West Colfax Avenue","city":"Lakewood","state":"CO","zip":"80401","dc_fast_ports":16}
+{"station_id":156482,"name":"COWEN DRIVE DC 1","status":"E","lat":39.412965,"lon":-107.220193,"street":"944 Cowen Dr","city":"Carbondale","state":"CO","zip":"81623","dc_fast_ports":1}
+{"station_id":163527,"name":"Centennial Promenade - Tesla Supercharger","status":"E","lat":39.567205,"lon":-104.877979,"street":"9555 East County Line Road","city":"Centennial","state":"CO","zip":"80112","dc_fast_ports":12}
+{"station_id":163729,"name":"GCEA EV STATION DCFC CB FIRE","status":"E","lat":38.870388,"lon":-106.98525,"street":"306 Maroon Ave","city":"Crested Butte","state":"CO","zip":"81224","dc_fast_ports":1}
+{"station_id":163730,"name":"GCEA EV STATION DCFC LAKE CITY","status":"E","lat":38.026382,"lon":-107.319733,"street":"100 Bluff St","city":"Lake City","state":"CO","zip":"81235","dc_fast_ports":1}
+{"station_id":164110,"name":"RWEPOA TOPAZ VILLAGE MARKET","status":"E","lat":39.643138,"lon":-106.592174,"street":"34295 US-6","city":"Edwards","state":"CO","zip":"81632","dc_fast_ports":1}
+{"station_id":164398,"name":"Walmart 3867 - Westminster, CO","status":"E","lat":39.94115,"lon":-104.99204,"street":"200 W. 136th Ave","city":"Westminster","state":"CO","zip":"80234","dc_fast_ports":3}
+{"station_id":164512,"name":"Walmart 986 - Frisco, CO","status":"E","lat":39.58664,"lon":-106.09525,"street":"840 Summit Blvd","city":"Frisco","state":"CO","zip":"80443","dc_fast_ports":4}
+{"station_id":164793,"name":"ECG AIRPORT DC 1","status":"E","lat":39.639872,"lon":-106.911927,"street":"216 Eldon Wilson Rd","city":"Gypsum","state":"CO","zip":"81637","dc_fast_ports":1}
+{"station_id":164794,"name":"ECG AIRPORT DC 2","status":"E","lat":39.639857,"lon":-106.912042,"street":"216 Eldon Wilson Rd","city":"Gypsum","state":"CO","zip":"81637","dc_fast_ports":1}
+{"station_id":164818,"name":"CHARGESTATION1 CHAMBER1","status":"E","lat":37.846947,"lon":-106.92504,"street":"904 S Main St","city":"Creede","state":"CO","zip":"81130","dc_fast_ports":1}
+{"station_id":165579,"name":"Kum & Go #0909 - Tesla Supercharger","status":"E","lat":40.059614,"lon":-106.387987,"street":"605 Park Avenue","city":"Kremmling","state":"CO","zip":"80459","dc_fast_ports":8}
+{"station_id":166864,"name":"The Village at Aspen Park - Tesla Supercharger","status":"E","lat":39.544084,"lon":-105.289877,"street":"25637 Conifer Road","city":"Conifer","state":"CO","zip":"80433","dc_fast_ports":8}
+{"station_id":167423,"name":"Superior, CO - Tesla Supercharger","status":"E","lat":39.954889,"lon":-105.164646,"street":"2 South Marshall Road","city":"Superior","state":"CO","zip":"80027","dc_fast_ports":16}
+{"station_id":167426,"name":"Kum & Go - Tesla Supercharger","status":"E","lat":39.971977,"lon":-104.748624,"street":"5112 East Bromley Lane","city":"Brighton","state":"CO","zip":"80603","dc_fast_ports":8}
+{"station_id":167942,"name":"Southwest Plaza DCFC","status":"E","lat":39.611246,"lon":-105.096943,"street":"8501 West Bowles Avenue","city":"Littleton","state":"CO","zip":"80123","dc_fast_ports":1}
+{"station_id":169285,"name":"TOWN OF AVON E. BENCHMAR DC1","status":"E","lat":39.633203,"lon":-106.520799,"street":"220 E. Benchmark RD","city":"Avon","state":"CO","zip":"81620","dc_fast_ports":1}
+{"station_id":169412,"name":"Walmart 1231 (Thornton, CO)","status":"E","lat":39.87568,"lon":-104.98436,"street":"9901 GRANT ST","city":"Thornton","state":"CO","zip":"80229","dc_fast_ports":4}
+{"station_id":169944,"name":"TOWN OF FRASER LIONS PONDS","status":"E","lat":39.943184,"lon":-105.809816,"street":"575 Zerex St","city":"Fraser","state":"CO","zip":"80442","dc_fast_ports":1}
+{"station_id":170200,"name":"Target T0147- Englewood, CO","status":"E","lat":39.59369,"lon":-104.88263,"street":"6767 S. Clinton St.","city":"Englewood","state":"CO","zip":"80112","dc_fast_ports":3}
+{"station_id":170299,"name":"Westminster City Center (Westminster, CO)","status":"E","lat":39.86435,"lon":-105.05244,"street":"9210-9440 North Sheridan Blvd","city":"Westminster","state":"CO","zip":"80031","dc_fast_ports":4}
+{"station_id":170313,"name":"Walmart 1252 (Highlands Ranch, CO)","status":"E","lat":39.56171,"lon":-104.91247,"street":"6675 BUSINESS CENTER DR","city":"HIGHLANDS RANCH","state":"CO","zip":"80130","dc_fast_ports":4}
+{"station_id":170315,"name":"Walmart 4734 (Arvada, CO)","status":"E","lat":39.80135,"lon":-105.10209,"street":"9400 RALSTON ROAD","city":"Arvada","state":"CO","zip":"80002","dc_fast_ports":4}
+{"station_id":170335,"name":"Colorado Mills Mall","status":"E","lat":39.7331,"lon":-105.15458,"street":"14500 W. Colfax Ave","city":"Lakewood","state":"CO","zip":"80401","dc_fast_ports":6}
+{"station_id":170522,"name":"Montrose, CO - Tesla Supercharger","status":"E","lat":38.481363,"lon":-107.87662,"street":"533 North 1st Street","city":"Montrose","state":"CO","zip":"81401","dc_fast_ports":8}
+{"station_id":173990,"name":"LINCOLN COMMONS LONE TREE DCFC","status":"E","lat":39.534177,"lon":-104.8827,"street":"10003 Commons St","city":"Lone Tree","state":"CO","zip":"80124","dc_fast_ports":1}
+{"station_id":182045,"name":"JRM DEL NORTE FAST","status":"E","lat":37.677883,"lon":-106.355217,"street":"595 Columbia Ave","city":"Del Norte","state":"CO","zip":"81132","dc_fast_ports":1}
+{"station_id":184904,"name":"GYPSUM SHOP&HOP #11","status":"E","lat":39.650679,"lon":-106.954306,"street":"800 Highway 6","city":"Gypsum","state":"CO","zip":"81637","dc_fast_ports":1}
+{"station_id":185123,"name":"Walmart 1045 (Lafayette, CO)","status":"E","lat":40.00632,"lon":-105.10381,"street":"745 US HIGHWAY 287","city":"Lafayette","state":"CO","zip":"80026","dc_fast_ports":4}
+{"station_id":185273,"name":"Kum & Go - Tesla Supercharger","status":"E","lat":40.514147,"lon":-107.53879,"street":"700 East Victory Way","city":"Craig","state":"CO","zip":"81625","dc_fast_ports":8}
+{"station_id":186161,"name":"Walmart 5370 (Longmont, CO)","status":"E","lat":40.20397,"lon":-105.09973,"street":"2514 MAIN ST","city":"Longmont","state":"CO","zip":"80504","dc_fast_ports":5}
+{"station_id":186323,"name":"MINTURN SHOP&HOP #12","status":"E","lat":39.585539,"lon":-106.429476,"street":"401 Main St","city":"Minturn","state":"CO","zip":"81645","dc_fast_ports":1}
+{"station_id":188004,"name":"SPRINGS UTIL CITY PARKING 02","status":"E","lat":38.831179,"lon":-104.822236,"street":"130 S Nevada Ave","city":"Colorado Springs","state":"CO","zip":"80903","dc_fast_ports":1}
+{"station_id":188005,"name":"SPRINGS UTIL CITY PARKING 01","status":"E","lat":38.831154,"lon":-104.822235,"street":"130 S Nevada Ave","city":"Colorado Springs","state":"CO","zip":"80903","dc_fast_ports":1}
+{"station_id":189344,"name":"EMICH VW STATION 2","status":"E","lat":39.710285,"lon":-104.996259,"street":"350 S Santa Fe Dr","city":"Denver","state":"CO","zip":"80223","dc_fast_ports":1}
+{"station_id":189345,"name":"EMICH VW STATION 1","status":"E","lat":39.7103,"lon":-104.996227,"street":"350 S Santa Fe Dr","city":"Denver","state":"CO","zip":"80223","dc_fast_ports":1}
+{"station_id":189386,"name":"UNITED POWER KEENESBURG1","status":"E","lat":40.11157,"lon":-104.52173,"street":"165 Market St","city":"Keenesburg","state":"CO","zip":"80643","dc_fast_ports":1}
+{"station_id":189650,"name":"Kroger King Soopers 129 (Erie, CO)","status":"E","lat":40.00247,"lon":-105.01135,"street":"1891 State Hwy 7","city":"Erie","state":"CO","zip":"80516","dc_fast_ports":4}
+{"station_id":189683,"name":"Macerich Flatiron Crossing (Broomfield, CO)","status":"E","lat":39.93243,"lon":-105.13551,"street":"1 West Flatiron Crossing Dr","city":"Broomfield","state":"CO","zip":"80021","dc_fast_ports":4}
+{"station_id":189686,"name":"Kum & Go #650 - Tesla Supercharger","status":"E","lat":39.09231906,"lon":-104.8526079,"street":"17970 Knollwood Drive","city":"Monument","state":"CO","zip":"80132","dc_fast_ports":8}
+{"station_id":190099,"name":"Target T1769 (Superior, CO)","status":"E","lat":39.95662,"lon":-105.17413,"street":"400 Marshall Road","city":"Superior","state":"CO","zip":"80027","dc_fast_ports":4}
+{"station_id":190423,"name":"Walmart 1492 - Aurora, CO","status":"E","lat":39.70318,"lon":-104.82568,"street":"14000 Exposition Ave.","city":"Aurora","state":"CO","zip":"80012","dc_fast_ports":3}
+{"station_id":190426,"name":"Walmart 3533 - Denver, CO","status":"E","lat":39.77068,"lon":-104.89856,"street":"7800 Smith Rd.","city":"Denver","state":"CO","zip":"80207","dc_fast_ports":6}
+{"station_id":190430,"name":"Walmart 1689 (Aurora, CO)","status":"E","lat":39.6136,"lon":-104.81337,"street":"5650 S Chambers Rd","city":"Aurora","state":"CO","zip":"80015","dc_fast_ports":4}
+{"station_id":190431,"name":"Walmart 5137 (Aurora, CO)","status":"E","lat":39.60584,"lon":-104.70639,"street":"6101 SOUTH AURORA PARKWAY","city":"Aurora","state":"CO","zip":"80016","dc_fast_ports":4}
+{"station_id":190445,"name":"Walmart 5033  Fort Morgan","status":"E","lat":40.26144,"lon":-103.77111,"street":"1300 Barlow Rd","city":"Fort Morgan","state":"CO","zip":"80701","dc_fast_ports":4}
+{"station_id":190450,"name":"I-70 Diner","status":"E","lat":39.28731,"lon":-103.06136,"street":"17044 CR-5","city":"Flagler","state":"CO","zip":"80815","dc_fast_ports":4}
+{"station_id":190763,"name":"Target T1178 (Loveland, CO)","status":"E","lat":40.40828,"lon":-105.00398,"street":"1725 Rocky Mountain Ave","city":"Loveland","state":"CO","zip":"80538","dc_fast_ports":4}
+{"station_id":191393,"name":"WCSA LEVEL 3 ESP250","status":"E","lat":37.473169,"lon":-106.792402,"street":"USFS-391","city":"Pagosa Springs","state":"CO","zip":"81147","dc_fast_ports":1}
+{"station_id":191771,"name":"Kroger King Soopers 124 (Glendale, CO)","status":"E","lat":39.70916,"lon":-104.93322,"street":"4600 Leetsdale Rd","city":"Glendale","state":"CO","zip":"80246","dc_fast_ports":4}
+{"station_id":192270,"name":"Twenty Ninth Street Shopping Mall","status":"E","lat":40.018092,"lon":-105.254735,"street":"1710 29th St","city":"Boulder","state":"CO","zip":"80301","dc_fast_ports":1}
+{"station_id":192469,"name":"Whole Foods Boulder (Pearl) A1","status":"E","lat":40.023456,"lon":-105.256672,"street":"2905 Pearl St","city":"Boulder","state":"CO","zip":"80301","dc_fast_ports":2}
+{"station_id":192875,"name":"HION NETWORK LA JUNTA DC2","status":"E","lat":38.000613,"lon":-103.592864,"street":"5 Walmart Way","city":"La Junta","state":"CO","zip":"81050","dc_fast_ports":1}
+{"station_id":192947,"name":"Kroger King Soopers 65 (Englewood, CO)","status":"E","lat":39.65513,"lon":-104.98916,"street":"101 Englewood Pkwy","city":"Englewood","state":"CO","zip":"80110","dc_fast_ports":4}
+{"station_id":193486,"name":"WREA MAIN ST LVL 3","status":"E","lat":40.036945,"lon":-107.912354,"street":"504 Main Street","city":"Meeker","state":"CO","zip":"81641","dc_fast_ports":1}
+{"station_id":194064,"name":"Kum & Go - Tesla Supercharger","status":"E","lat":39.64591144,"lon":-106.0800734,"street":"101 Ruby Ranch Road","city":"Silverthorne","state":"CO","zip":"80498","dc_fast_ports":8}
+{"station_id":194917,"name":"Target T1326 (Castle Rock, CO)","status":"E","lat":39.40762,"lon":-104.85716,"street":"5010 Founders Pkwy","city":"Castle Rock","state":"CO","zip":"80108","dc_fast_ports":4}
+{"station_id":195776,"name":"Edwards Station - Tesla Supercharger","status":"E","lat":39.64855654,"lon":-106.5871433,"street":"434 Edwards Access Road","city":"Edwards","state":"CO","zip":"81632","dc_fast_ports":8}
+{"station_id":196019,"name":"ODELLS AKRON YW LV3 ST1","status":"E","lat":40.158769,"lon":-103.210609,"street":"276 E 1st St","city":"Akron","state":"CO","zip":"80720","dc_fast_ports":1}
+{"station_id":196303,"name":"HION NETWORK ALAMOSA DC1","status":"E","lat":37.466828,"lon":-105.864714,"street":"610 State Ave","city":"Alamosa","state":"CO","zip":"81101","dc_fast_ports":1}
+{"station_id":196379,"name":"HION NETWORK ALAMOSA DC2","status":"E","lat":37.466808,"lon":-105.864715,"street":"610 State Ave","city":"Alamosa","state":"CO","zip":"81101","dc_fast_ports":1}
+{"station_id":197425,"name":"Boulevard 1 - Tesla Supercharger","status":"E","lat":39.7175888,"lon":-104.905923,"street":"44 Pontiac St","city":"Denver","state":"CO","zip":"80224","dc_fast_ports":18}
+{"station_id":197930,"name":"SHQ PUBLIC SEDALIA DC2","status":"E","lat":39.442127,"lon":-104.96771,"street":"5496 US HIGHWAY 85","city":"Sedalia","state":"CO","zip":"80135","dc_fast_ports":1}
+{"station_id":197931,"name":"SHQ PUBLIC SEDALIA DC1","status":"E","lat":39.442113,"lon":-104.967651,"street":"5496 US HIGHWAY 85","city":"Sedalia","state":"CO","zip":"80135","dc_fast_ports":1}
+{"station_id":199132,"name":"BDO PUBLIC BENNETT DC1","status":"E","lat":39.742599,"lon":-104.430433,"street":"1092 Cedar Street","city":"Bennett","state":"CO","zip":"80102","dc_fast_ports":1}
+{"station_id":199137,"name":"BDO PUBLIC BENNETT DC2","status":"E","lat":39.742681,"lon":-104.430633,"street":"1092 cedar street","city":"Bennett","state":"CO","zip":"80102","dc_fast_ports":1}
+{"station_id":199191,"name":"Kroger King Soopers 126 (Parker, CO)","status":"E","lat":39.55953,"lon":-104.78379,"street":"17761 COTTONWOOD DRIVE","city":"Parker","state":"CO","zip":"80134","dc_fast_ports":4}
+{"station_id":200746,"name":"GRAND LAKE DCFC 1","status":"E","lat":40.252214,"lon":-105.818239,"street":"1029 Park Ave","city":"Grand Lake","state":"CO","zip":"80447","dc_fast_ports":1}
+{"station_id":200747,"name":"GRAND LAKE DCFC 2","status":"E","lat":40.252214,"lon":-105.818185,"street":"1029 Park Ave","city":"Grand Lake","state":"CO","zip":"80447","dc_fast_ports":1}
+{"station_id":200950,"name":"Macerich Twenty Ninth Street Mall (Boulder, CO)","status":"E","lat":40.01844,"lon":-105.25708,"street":"1776 29th St","city":"Boulder","state":"CO","zip":"80301","dc_fast_ports":4}
+{"station_id":201074,"name":"CITY OF ASPEN CITY HALL","status":"E","lat":39.191855,"lon":-106.818515,"street":"415 Rio Grande Pl","city":"Aspen","state":"CO","zip":"81611","dc_fast_ports":1}
+{"station_id":201303,"name":"Mountain Village Gondola Parking Garage - Tesla Supercharger","status":"E","lat":37.9333253,"lon":-107.8546008,"street":"455 Mountain Village Blvd","city":"Mountain Village","state":"CO","zip":"81435","dc_fast_ports":8}
+{"station_id":201840,"name":"Kroger King Soopers 114 (Commerce City, CO)","status":"E","lat":39.88749,"lon":-104.813,"street":"15051 E 104th Ave","city":"Commerce City","state":"CO","zip":"80022","dc_fast_ports":4}
+{"station_id":202999,"name":"MARKLEY MOTOR 1 MARKLEY GM CP2","status":"E","lat":40.541602,"lon":-105.077739,"street":"3325 S College Ave","city":"Fort Collins","state":"CO","zip":"80525","dc_fast_ports":1}
+{"station_id":204795,"name":"Winn-Marion HQ","status":"E","lat":39.5914691,"lon":-104.8289455,"street":"7151 South Blackhawk Street","city":"Centennial","state":"CO","zip":"80112","dc_fast_ports":2}
+{"station_id":204970,"name":"GRAND VAIL ST1 DC STATION 1","status":"E","lat":39.637032,"lon":-106.402843,"street":"1300 Westhaven Dr","city":"Vail","state":"CO","zip":"81657","dc_fast_ports":1}
+{"station_id":205305,"name":"TOWN OF AVON E. BENCHMAR DC2","status":"E","lat":39.633172,"lon":-106.520832,"street":"220 E. Benchmark RD","city":"Avon","state":"CO","zip":"81620","dc_fast_ports":1}
+{"station_id":205619,"name":"3RD STREET FAST 3RD STREET FAST","status":"E","lat":39.246257,"lon":-106.291219,"street":"Harrison & 3rd","city":"Leadville","state":"CO","zip":"80461","dc_fast_ports":1}
+{"station_id":206173,"name":"Evergreen 56th and Tower (Denver, CO)","status":"E","lat":39.79994,"lon":-104.7709,"street":"18552 E 57th Ave","city":"Denver","state":"CO","zip":"80249","dc_fast_ports":6}
+{"station_id":206973,"name":"UNITED POWER CVSC DCFC","status":"E","lat":40.139984,"lon":-104.979449,"street":"9586 E I-25 Frontage Rd","city":"Longmont","state":"CO","zip":"80504","dc_fast_ports":1}
+{"station_id":212409,"name":"Park Meadows DCFC","status":"E","lat":39.56381,"lon":-104.875729,"street":"8401 Park Meadows Center Dr.","city":"Lone Tree","state":"CO","zip":"80124","dc_fast_ports":1}
+{"station_id":213326,"name":"HION NETWORK LA JUNTA DC1","status":"E","lat":38.00065,"lon":-103.5929,"street":"5 Walmart Way","city":"La Junta","state":"CO","zip":"81050","dc_fast_ports":1}
+{"station_id":213970,"name":"Phil Long EV Outlet","status":"E","lat":38.81407458,"lon":-104.8312957,"street":"1338 Motor City drive","city":"Colorado Springs","state":"CO","zip":"80905","dc_fast_ports":4}
+{"station_id":214278,"name":"East-West Resorts Edwards Station (Edwards, CO)","status":"E","lat":39.64848,"lon":-106.58748,"street":"434 Edwards Access Rd","city":"Edwards","state":"CO","zip":"81632","dc_fast_ports":4}
+{"station_id":216615,"name":"Regency Cherrywood SC (Centennial, CO)","status":"E","lat":39.57924,"lon":-104.96206,"street":"7575 S University Blvd","city":"Centennial","state":"CO","zip":"80122","dc_fast_ports":4}
+{"station_id":218523,"name":"HION NETWORK LIMON DC2","status":"E","lat":39.264423,"lon":-103.671776,"street":"250 Main St","city":"Limon","state":"CO","zip":"80828","dc_fast_ports":1}
+{"station_id":220199,"name":"Colorado Welcome Center - Tesla Supercharger","status":"E","lat":38.089379,"lon":-102.618385,"street":"109  E Beech St","city":"Lamar","state":"CO","zip":"81052","dc_fast_ports":8}
+{"station_id":222830,"name":"Stapp Interstate Toyota","status":"E","lat":40.117983,"lon":-104.978132,"street":"8019 Raspberry Wy.","city":"Frederick","state":"CO","zip":"80504","dc_fast_ports":2}
+{"station_id":224528,"name":"Peak Kia","status":"E","lat":39.6264509802,"lon":-105.0922305999,"street":"5077 S Wadsworth Blvd","city":"Littleton","state":"CO","zip":"80123","dc_fast_ports":8}
+{"station_id":224565,"name":"Kum & Go - Tesla Supercharger","status":"E","lat":39.83205,"lon":-105.02391,"street":"7450 Federal Blvd","city":"Westminster","state":"CO","zip":"80030","dc_fast_ports":8}
+{"station_id":224591,"name":"QT CHARGERS 4210-STATION 2","status":"E","lat":39.774749,"lon":-104.882515,"street":"9111 E 40th Ave","city":"Denver","state":"CO","zip":"80238","dc_fast_ports":1}
+{"station_id":224620,"name":"QT CHARGERS 4210-STATION 1","status":"E","lat":39.774709,"lon":-104.882529,"street":"9111 E 40th Ave","city":"Denver","state":"CO","zip":"80238","dc_fast_ports":1}
+{"station_id":224674,"name":"RED ROCK KIA RRK STATION 1","status":"E","lat":39.025651,"lon":-108.500434,"street":"2980 US-50","city":"Grand Junction","state":"CO","zip":"81503","dc_fast_ports":1}
+{"station_id":225425,"name":"CITY OF ASPEN S GALENA LEVEL3","status":"E","lat":39.186962,"lon":-106.819336,"street":"501 S Galena St","city":"Aspen","state":"CO","zip":"81611","dc_fast_ports":1}
+{"station_id":225701,"name":"George's Drive Inn","status":"E","lat":37.652696,"lon":-104.792025,"street":"564 US-85 #87","city":"Walsenburg","state":"CO","zip":"81089","dc_fast_ports":1}
+{"station_id":227428,"name":"YVEA STEAMBOAT MOFFAT","status":"E","lat":40.150096,"lon":-106.908078,"street":"98 Moffat Ave","city":"Yampa","state":"CO","zip":"80483","dc_fast_ports":1}
+{"station_id":227785,"name":"HION NETWORK CANON CITY DC1","status":"E","lat":38.439811,"lon":-105.240958,"street":"420 Main St","city":"Cañon City","state":"CO","zip":"81212","dc_fast_ports":1}
+{"station_id":227786,"name":"HION NETWORK CANON CITY DC2","status":"E","lat":38.439811,"lon":-105.240965,"street":"420 Main St","city":"Cañon City","state":"CO","zip":"81212","dc_fast_ports":1}
+{"station_id":227967,"name":"Whole Foods - Union Station","status":"E","lat":39.754975,"lon":-105.000729,"street":"1701 Wewatta St","city":"Denver","state":"CO","zip":"80202","dc_fast_ports":4}
+{"station_id":228387,"name":"Ideal Market Capitol Hill","status":"E","lat":39.733529,"lon":-104.976263,"street":"900 E 11th Ave","city":"Denver","state":"CO","zip":"80218","dc_fast_ports":2}
+{"station_id":228450,"name":"Jax Outdoor Gear","status":"E","lat":40.601744,"lon":-105.07431,"street":"1200 N College Ave","city":"Fort Collins","state":"CO","zip":"80524","dc_fast_ports":1}
+{"station_id":228755,"name":"King Soopers Aurora #52","status":"E","lat":39.7403036,"lon":-104.812581,"street":"15109 E Colfax Ave","city":"Aurora","state":"CO","zip":"80011","dc_fast_ports":4}
+{"station_id":228816,"name":"Belmar","status":"E","lat":39.70817,"lon":-105.08027,"street":"440 S Wadsworth Blvd","city":"Lakewood","state":"CO","zip":"80226","dc_fast_ports":2}
+{"station_id":229427,"name":"GCEA EV STATION CPE250TEST","status":"E","lat":38.454933,"lon":-107.322105,"street":"16171 CO-92","city":"Gunnison","state":"CO","zip":"81230","dc_fast_ports":1}
+{"station_id":231111,"name":"DC CORRIDOR MCFAST CHARGE 2","status":"E","lat":38.990423,"lon":-104.806011,"street":"1245 Interquest Pkwy","city":"Colorado Springs","state":"CO","zip":"80921","dc_fast_ports":1}
+{"station_id":231112,"name":"DC CORRIDOR MCFAST CHARGE 1","status":"E","lat":38.990377,"lon":-104.806092,"street":"1245 Interquest Pkwy","city":"Colorado Springs","state":"CO","zip":"80921","dc_fast_ports":1}
+{"station_id":231694,"name":"Central Main St Parking Garage - Tesla Supercharger","status":"E","lat":38.26698,"lon":-104.609245,"street":"101-149  Richmond Avenue","city":"Pueblo","state":"CO","zip":"81003","dc_fast_ports":12}
+{"station_id":233043,"name":"Grub & Scrub - Tesla Supercharger","status":"E","lat":39.452595,"lon":-108.045887,"street":"28 Cardinal Way","city":"Parachute","state":"CO","zip":"81635","dc_fast_ports":12}
+{"station_id":233318,"name":"Larkridge Shopping Center","status":"E","lat":39.998445,"lon":-104.97864,"street":"16647 Washington St","city":"Thornton","state":"CO","zip":"80023","dc_fast_ports":4}
+{"station_id":233506,"name":"RRAG STATION 2","status":"E","lat":39.11486,"lon":-108.65301,"street":"2162 Highway 6 and 50","city":"Grand Junction","state":"CO","zip":"81505","dc_fast_ports":1}
+{"station_id":233507,"name":"RRAG HYUNDAI STATION","status":"E","lat":39.11486,"lon":-108.653008,"street":"2154 US-50","city":"Grand Junction","state":"CO","zip":"81505","dc_fast_ports":1}
+{"station_id":235871,"name":"CDPHE BLDG B DC1","status":"E","lat":39.703964,"lon":-104.937467,"street":"700 S Ash St","city":"Denver","state":"CO","zip":"80246","dc_fast_ports":1}
+{"station_id":238046,"name":"Tri County Ford","status":"E","lat":38.11444,"lon":-102.62514,"street":"7240 HWY 50","city":"Lamar","state":"CO","zip":"81052","dc_fast_ports":2}
+{"station_id":238822,"name":"REI Denver","status":"E","lat":39.755826,"lon":-105.010361,"street":"1416 Platte St","city":"Denver","state":"CO","zip":"80202","dc_fast_ports":2}
+{"station_id":240773,"name":"Bristol Village","status":"E","lat":39.70341,"lon":-104.79045,"street":"700 S Buckley Rd","city":"Aurora","state":"CO","zip":"80017","dc_fast_ports":4}
+{"station_id":240949,"name":"STERLING EV ST1 PL1","status":"E","lat":40.625229,"lon":-103.208916,"street":"130 North 4th Street","city":"Sterling","state":"CO","zip":"80751","dc_fast_ports":1}
+{"station_id":250657,"name":"STERLING EV ST1 PL2","status":"E","lat":40.625234,"lon":-103.208976,"street":"130 North 4th Street","city":"Sterling","state":"CO","zip":"80751","dc_fast_ports":1}
+{"station_id":252179,"name":"HION NETWORK LAMAR DC2","status":"E","lat":38.089669,"lon":-102.618088,"street":"109 E Beech St","city":"Lamar","state":"CO","zip":"81052","dc_fast_ports":1}
+{"station_id":252180,"name":"HION NETWORK LAMAR DC1","status":"E","lat":38.089698,"lon":-102.618026,"street":"109 E Beech St","city":"Lamar","state":"CO","zip":"81052","dc_fast_ports":1}
+{"station_id":252995,"name":"MAVERIK DACONO PL2","status":"E","lat":40.08689,"lon":-104.974714,"street":"127 Laura Way","city":"Dacono","state":"CO","zip":"80514","dc_fast_ports":1}
+{"station_id":252996,"name":"MAVERIK DACONO PL1","status":"E","lat":40.086886,"lon":-104.974663,"street":"127 Laura Way","city":"Dacono","state":"CO","zip":"80514","dc_fast_ports":1}
+{"station_id":253751,"name":"Peak Kia - Service Center","status":"E","lat":39.6263629407765,"lon":-105.092448077447,"street":"5077 S Wadsworth Blvd","city":"Littleton","state":"CO","zip":"80123","dc_fast_ports":1}
+{"station_id":254198,"name":"DC CORRIDOR WHEAT RIDGE PL1","status":"E","lat":39.787328,"lon":-105.112527,"street":"5071 Kipling Street","city":"Wheat Ridge","state":"CO","zip":"80033","dc_fast_ports":1}
+{"station_id":254199,"name":"DC CORRIDOR WHEAT RIDGE PL2","status":"E","lat":39.787329,"lon":-105.112555,"street":"5071 Kipling Street","city":"Wheat Ridge","state":"CO","zip":"80033","dc_fast_ports":1}
+{"station_id":254200,"name":"DC CORRIDOR WHEAT RIDGE PL3","status":"E","lat":39.787326,"lon":-105.112589,"street":"5071 Kipling Street","city":"Wheat Ridge","state":"CO","zip":"80033","dc_fast_ports":1}
+{"station_id":254201,"name":"DC CORRIDOR WHEAT RIDGE PL4","status":"E","lat":39.787325,"lon":-105.112623,"street":"5071 Kipling Street","city":"Wheat Ridge","state":"CO","zip":"80033","dc_fast_ports":1}
+{"station_id":254261,"name":"Shortline GMC","status":"E","lat":39.69309654179441,"lon":-104.8668143181602,"street":"1301  Havana St","city":"Aurora","state":"CO","zip":"80012","dc_fast_ports":2}
+{"station_id":254311,"name":"DC CORRIDOR ESTES PARK PL3","status":"E","lat":40.378953,"lon":-105.513482,"street":"500 Big Thompson Avenue","city":"Estes Park","state":"CO","zip":"80517","dc_fast_ports":1}
+{"station_id":254312,"name":"DC CORRIDOR ESTES PARK PL4","status":"E","lat":40.378949,"lon":-105.513439,"street":"500 Big Thompson Avenue","city":"Estes Park","state":"CO","zip":"80517","dc_fast_ports":1}
+{"station_id":255464,"name":"HION NETWORK LA JUNTA PL1","status":"E","lat":38.000626,"lon":-103.592868,"street":"5 Walmart Way","city":"La Junta","state":"CO","zip":"81050","dc_fast_ports":1}
+{"station_id":255465,"name":"HION NETWORK LA JUNTA PL2","status":"E","lat":38.000618,"lon":-103.592836,"street":"5 Walmart Way","city":"La Junta","state":"CO","zip":"81050","dc_fast_ports":1}
+{"station_id":255625,"name":"DC CORRIDOR ESTES PARK PL1","status":"E","lat":40.378967,"lon":-105.513453,"street":"500 Big Thompson Avenue","city":"Estes Park","state":"CO","zip":"80517","dc_fast_ports":1}
+{"station_id":256392,"name":"HION NETWORK LAMAR PL1","status":"E","lat":38.089692,"lon":-102.618059,"street":"109 East Beech Street","city":"Lamar","state":"CO","zip":"81052","dc_fast_ports":1}
+{"station_id":256393,"name":"HION NETWORK LAMAR PL2","status":"E","lat":38.0897,"lon":-102.618036,"street":"109 East Beech Street","city":"Lamar","state":"CO","zip":"81052","dc_fast_ports":1}
+{"station_id":256445,"name":"XROADSHYUNDAI HYUNDAI EAST ST","status":"E","lat":40.431229,"lon":-104.994976,"street":"3870 Byrd Dr","city":"Loveland","state":"CO","zip":"80538","dc_fast_ports":1}
+{"station_id":256452,"name":"DC CORRIDOR ESTES PARK PL2","status":"E","lat":40.378933,"lon":-105.513467,"street":"500 Big Thompson Avenue","city":"Estes Park","state":"CO","zip":"80517","dc_fast_ports":1}
+{"station_id":256864,"name":"XROADSHYUNDAI WEST","status":"E","lat":40.431697,"lon":-104.994748,"street":"3870 Byrd Dr","city":"Loveland","state":"CO","zip":"80538","dc_fast_ports":1}
+{"station_id":257137,"name":"HION NETWORK CANON CITY PL1","status":"E","lat":38.439738,"lon":-105.240972,"street":"403 Royal Gorge Boulevard","city":"Cañon City","state":"CO","zip":"81212","dc_fast_ports":1}
+{"station_id":257138,"name":"HION NETWORK CANON CITY PL2","status":"E","lat":38.439722,"lon":-105.241016,"street":"403 Royal Gorge Boulevard","city":"Cañon City","state":"CO","zip":"81212","dc_fast_ports":1}
+{"station_id":257262,"name":"DC CORRIDOR FAIRPLAY PL1","status":"E","lat":39.221481,"lon":-105.997568,"street":"901 Main Street","city":"Fairplay","state":"CO","zip":"80440","dc_fast_ports":1}
+{"station_id":257263,"name":"DC CORRIDOR FAIRPLAY PL2","status":"E","lat":39.221476,"lon":-105.997534,"street":"901 Main Street","city":"Fairplay","state":"CO","zip":"80440","dc_fast_ports":1}
+{"station_id":257751,"name":"Parker Crossroads Shopping Center","status":"E","lat":39.52043,"lon":-104.76689,"street":"10831 Crossroads Dr","city":"Parker","state":"CO","zip":"80134","dc_fast_ports":4}
+{"station_id":257794,"name":"CENTENNIAL PARK PAGOSA SPGS PL1","status":"E","lat":37.265635,"lon":-107.012042,"street":"80 South 5th Street","city":"Pagosa Springs","state":"CO","zip":"81147","dc_fast_ports":1}
+{"station_id":257795,"name":"CENTENNIAL PARK PAGOSA SPGS PL2","status":"E","lat":37.265636,"lon":-107.011993,"street":"80 South 5th Street","city":"Pagosa Springs","state":"CO","zip":"81147","dc_fast_ports":1}
+{"station_id":259010,"name":"ES1 SALIDA PL1","status":"E","lat":38.523482,"lon":-105.983897,"street":"1 County Road 105","city":"Salida","state":"CO","zip":"81201","dc_fast_ports":1}
+{"station_id":259011,"name":"ES1 SALIDA PL2","status":"E","lat":38.523504,"lon":-105.98391,"street":"1 County Road 105","city":"Salida","state":"CO","zip":"81201","dc_fast_ports":1}
+{"station_id":259570,"name":"VOLVO CAR USA GW SPRINGS PL2","status":"E","lat":39.531081,"lon":-107.326016,"street":"2115 Grand Avenue","city":"Glenwood Springs","state":"CO","zip":"81601","dc_fast_ports":1}
+{"station_id":259571,"name":"VOLVO CAR USA GW SPRINGS PL1","status":"E","lat":39.531081,"lon":-107.325973,"street":"2115 Grand Avenue","city":"Glenwood Springs","state":"CO","zip":"81601","dc_fast_ports":1}
+{"station_id":259632,"name":"VOLVO CAR USA GW SPRINGS PL3","status":"E","lat":39.531083,"lon":-107.325927,"street":"2115 Grand Avenue","city":"Glenwood Springs","state":"CO","zip":"81601","dc_fast_ports":1}
+{"station_id":259633,"name":"VOLVO CAR USA GW SPRINGS PL4","status":"E","lat":39.531084,"lon":-107.325916,"street":"2115 Grand Avenue","city":"Glenwood Springs","state":"CO","zip":"81601","dc_fast_ports":1}
+{"station_id":259728,"name":"Highlands at Briargate - Tesla Supercharger","status":"E","lat":38.965751,"lon":-104.785147,"street":"9258-9288 Forest Bluffs","city":"Colorado Springs","state":"CO","zip":"80920","dc_fast_ports":16}
+{"station_id":259752,"name":"CITY OF DURANGO TC-DCFC-1","status":"E","lat":37.272393,"lon":-107.883261,"street":"250 W 8th St","city":"Durango","state":"CO","zip":"81301","dc_fast_ports":1}
+{"station_id":259753,"name":"CITY OF DURANGO TC-DCFC-2","status":"E","lat":37.272367,"lon":-107.883272,"street":"250 W 8th St","city":"Durango","state":"CO","zip":"81301","dc_fast_ports":1}
+{"station_id":259758,"name":"MAVERIK GRANBY PL2","status":"E","lat":40.085786,"lon":-105.94739,"street":"308 West Agate Avenue","city":"Granby","state":"CO","zip":"80446","dc_fast_ports":1}
+{"station_id":259759,"name":"MAVERIK GRANBY PL1","status":"E","lat":40.085915,"lon":-105.946739,"street":"308 West Agate Avenue","city":"Granby","state":"CO","zip":"80446","dc_fast_ports":1}
+{"station_id":259824,"name":"HION NETWORK ALAMOSA PL1","status":"E","lat":37.466812,"lon":-105.86474,"street":"610 State Avenue","city":"Alamosa","state":"CO","zip":"81101","dc_fast_ports":1}
+{"station_id":259825,"name":"HION NETWORK ALAMOSA PL2","status":"E","lat":37.466813,"lon":-105.86472,"street":"610 State Avenue","city":"Alamosa","state":"CO","zip":"81101","dc_fast_ports":1}
+{"station_id":259953,"name":"MONTROSE EV 1 MONTROSE PL1","status":"E","lat":38.481523,"lon":-107.876459,"street":"533 N 1st St","city":"Montrose","state":"CO","zip":"81401","dc_fast_ports":1}
+{"station_id":259954,"name":"MONTROSE EV 1 MONTROSE PL2","status":"E","lat":38.481458,"lon":-107.876442,"street":"533 N 1st St","city":"Montrose","state":"CO","zip":"81401","dc_fast_ports":1}
+{"station_id":259972,"name":"7Charge - Fort Lupton 41743","status":"E","lat":40.09481,"lon":-104.8112,"street":"641 14th St","city":"Fort Lupton","state":"CO","zip":"80621","dc_fast_ports":2}
+{"station_id":259973,"name":"7Charge - Louisville 41348","status":"E","lat":39.9620430484017,"lon":-105.1274621865082,"street":"1360 S 96th St","city":"Louisville","state":"CO","zip":"80027","dc_fast_ports":4}
+{"station_id":260039,"name":"HION NETWORK OURAY PL2","status":"E","lat":38.029535,"lon":-107.67348,"street":"1230 Main Street","city":"Ouray","state":"CO","zip":"81427","dc_fast_ports":1}
+{"station_id":260040,"name":"HION NETWORK OURAY PL1","status":"E","lat":38.029541,"lon":-107.673453,"street":"1230 Main Street","city":"Ouray","state":"CO","zip":"81427","dc_fast_ports":1}
+{"station_id":260071,"name":"In-N-Out Denver-- 4597 N. Central park blvd","status":"E","lat":39.77968,"lon":-104.88333,"street":"4597 Central Park Blvd","city":"Denver","state":"CO","zip":"80238","dc_fast_ports":4}
+{"station_id":260188,"name":"GPM INVESTMENTS 4590 DC2","status":"E","lat":38.949233,"lon":-104.803144,"street":"8105 N Academy Blvd","city":"Colorado Springs","state":"CO","zip":"80920","dc_fast_ports":1}
+{"station_id":260189,"name":"GPM INVESTMENTS 4590 DC1","status":"E","lat":38.94922,"lon":-104.80317,"street":"8105 N Academy Blvd","city":"Colorado Springs","state":"CO","zip":"80920","dc_fast_ports":1}
+{"station_id":260253,"name":"CircleK - Colorado City, CA","status":"E","lat":37.9614,"lon":-104.79417,"street":"8950 S I-25","city":"Colorado City","state":"CO","zip":"81004","dc_fast_ports":4}
+{"station_id":260388,"name":"CITY OF ASPEN RIO GRANDE DCFC","status":"E","lat":39.191432,"lon":-106.817755,"street":"427 Rio Grande Pl","city":"Aspen","state":"CO","zip":"81611","dc_fast_ports":1}
+{"station_id":260490,"name":"ALOHA DIVIDE I CHARGE YOU","status":"E","lat":38.941731,"lon":-105.158417,"street":"11027 US-24","city":"Divide","state":"CO","zip":"80814","dc_fast_ports":1}
+{"station_id":260491,"name":"ALOHA DIVIDE I CHARGE, TOO","status":"E","lat":38.941759,"lon":-105.158419,"street":"11027 US-24","city":"Divide","state":"CO","zip":"80814","dc_fast_ports":1}
+{"station_id":260651,"name":"ANNEX SITE GEORGETOWN PL4","status":"E","lat":39.711727,"lon":-105.695703,"street":"1120 Argentine St","city":"Georgetown","state":"CO","zip":"80444","dc_fast_ports":1}
+{"station_id":260652,"name":"ANNEX SITE GEORGETOWN PL1","status":"E","lat":39.71184,"lon":-105.695664,"street":"1120 Argentine St","city":"Georgetown","state":"CO","zip":"80444","dc_fast_ports":1}
+{"station_id":260653,"name":"ANNEX SITE GEORGETOWN PL2","status":"E","lat":39.711815,"lon":-105.695674,"street":"1120 Argentine St","city":"Georgetown","state":"CO","zip":"80444","dc_fast_ports":1}
+{"station_id":260654,"name":"ANNEX SITE GEORGETOWN PL3","status":"E","lat":39.7118,"lon":-105.695674,"street":"1120 Argentine St","city":"Georgetown","state":"CO","zip":"80444","dc_fast_ports":1}
+{"station_id":260718,"name":"MOFFAT COUNTY DINOSAUR PL1","status":"E","lat":40.245225,"lon":-109.008935,"street":"101 Stegosaurus Freeway","city":"Dinosaur","state":"CO","zip":"81610","dc_fast_ports":1}
+{"station_id":260922,"name":"MAVERIK RIFLE PL1","status":"E","lat":39.522277,"lon":-107.777699,"street":"705 Taugenbaugh Boulevard","city":"Rifle","state":"CO","zip":"81650","dc_fast_ports":1}
+{"station_id":260923,"name":"MAVERIK RIFLE PL2","status":"E","lat":39.522246,"lon":-107.777691,"street":"705 Taugenbaugh Boulevard","city":"Rifle","state":"CO","zip":"81650","dc_fast_ports":1}
+{"station_id":260924,"name":"MAVERIK RIFLE PL3","status":"E","lat":39.522221,"lon":-107.777696,"street":"705 Taugenbaugh Boulevard","city":"Rifle","state":"CO","zip":"81650","dc_fast_ports":1}
+{"station_id":260925,"name":"MAVERIK RIFLE PL4","status":"E","lat":39.522197,"lon":-107.777683,"street":"705 Taugenbaugh Boulevard","city":"Rifle","state":"CO","zip":"81650","dc_fast_ports":1}
+{"station_id":261276,"name":"MAVERIK SB SPRINGS PL1","status":"E","lat":40.468088,"lon":-106.827517,"street":"80 Anglers Drive","city":"Steamboat Springs","state":"CO","zip":"80487","dc_fast_ports":1}
+{"station_id":261277,"name":"MAVERIK SB SPRINGS PL2","status":"E","lat":40.468075,"lon":-106.82755,"street":"80 Anglers Drive","city":"Steamboat Springs","state":"CO","zip":"80487","dc_fast_ports":1}
+{"station_id":261282,"name":"CSG EV BOULDER PL1","status":"E","lat":40.018617,"lon":-105.274839,"street":"1500 Pearl St","city":"Boulder","state":"CO","zip":"80302","dc_fast_ports":1}
+{"station_id":261283,"name":"CSG EV BOULDER PL2","status":"E","lat":40.018602,"lon":-105.274835,"street":"1500 Pearl St","city":"Boulder","state":"CO","zip":"80302","dc_fast_ports":1}
+{"station_id":261284,"name":"CSG EV BOULDER PL3","status":"E","lat":40.018594,"lon":-105.274834,"street":"1500 Pearl St","city":"Boulder","state":"CO","zip":"80302","dc_fast_ports":1}
+{"station_id":261285,"name":"CSG EV BOULDER PL4","status":"E","lat":40.018589,"lon":-105.274827,"street":"1500 Pearl St","city":"Boulder","state":"CO","zip":"80302","dc_fast_ports":1}
+{"station_id":261392,"name":"MAVERIK CRAIG PL1","status":"E","lat":40.51411,"lon":-107.538895,"street":"700 East Victory Way","city":"Craig","state":"CO","zip":"81625","dc_fast_ports":1}
+{"station_id":261393,"name":"MAVERIK CRAIG PL2","status":"E","lat":40.514061,"lon":-107.538908,"street":"700 East Victory Way","city":"Craig","state":"CO","zip":"81625","dc_fast_ports":1}
+{"station_id":261711,"name":"MOFFAT COUNTY DINOSAUR PL2","status":"E","lat":40.245228,"lon":-109.008964,"street":"101 Stegosaurus Freeway","city":"Dinosaur","state":"CO","zip":"81610","dc_fast_ports":1}
+{"station_id":261725,"name":"PURGATORY PURGATORY PL1","status":"E","lat":37.631182,"lon":-107.814244,"street":"1 Skier Place","city":"Durango","state":"CO","zip":"81301","dc_fast_ports":1}
+{"station_id":261726,"name":"PURGATORY PURGATORY PL2","status":"E","lat":37.631227,"lon":-107.814175,"street":"1 Skier Place","city":"Durango","state":"CO","zip":"81301","dc_fast_ports":1}
+{"station_id":262316,"name":"MAVERIK 2905","status":"E","lat":40.337779,"lon":-105.094449,"street":"1265 Grand Market Ave","city":"Berthoud","state":"CO","zip":"80513","dc_fast_ports":1}
+{"station_id":262649,"name":"HION NETWORK BURLINGTON PL1","status":"E","lat":39.30034,"lon":-102.278233,"street":"122 South Lincoln Street","city":"Burlington","state":"CO","zip":"80807","dc_fast_ports":1}
+{"station_id":262650,"name":"HION NETWORK BURLINGTON PL2","status":"E","lat":39.300309,"lon":-102.278234,"street":"122 South Lincoln Street","city":"Burlington","state":"CO","zip":"80807","dc_fast_ports":1}
+{"station_id":262662,"name":"MAVERIK WELLINGTON PL3","status":"E","lat":40.703654,"lon":-104.999395,"street":"8150 6th St","city":"Wellington","state":"CO","zip":"80549","dc_fast_ports":1}
+{"station_id":262663,"name":"MAVERIK WELLINGTON PL4","status":"E","lat":40.703671,"lon":-104.999405,"street":"8150 6th St","city":"Wellington","state":"CO","zip":"80549","dc_fast_ports":1}
+{"station_id":263005,"name":"MAVERIK WELLINGTON PL1","status":"E","lat":40.703654,"lon":-104.999495,"street":"8150 6th St","city":"Wellington","state":"CO","zip":"80549","dc_fast_ports":1}
+{"station_id":263006,"name":"MAVERIK WELLINGTON PL2","status":"E","lat":40.703661,"lon":-104.999461,"street":"8150 6th St","city":"Wellington","state":"CO","zip":"80549","dc_fast_ports":1}
+{"station_id":279324,"name":"Regency Belleview Square (Greenwood Village, CO)","status":"E","lat":39.6258,"lon":-104.885,"street":"4910 S Yosemit Street","city":"Greenwood Village","state":"CO","zip":"80111","dc_fast_ports":6}
+{"station_id":279368,"name":"Marketplace at Bergen Park (Evergreen, CO)","status":"E","lat":39.69335,"lon":-105.35702,"street":"1173 Bergen Pkwy","city":"Evergreen","state":"CO","zip":"80439","dc_fast_ports":4}
+{"station_id":279370,"name":"Columbine Knolls Village (Littleton, CO)","status":"E","lat":39.56754,"lon":-105.0804,"street":"8156 S Wadsworth Blvd","city":"Littleton","state":"CO","zip":"80128","dc_fast_ports":6}
+{"station_id":279374,"name":"Regency Center Place of Greeley (Greeley, CO)","status":"E","lat":40.39503,"lon":-104.74446,"street":"4578 Center Place Drive","city":"Greeley","state":"CO","zip":"80634","dc_fast_ports":8}
+{"station_id":297172,"name":"7Charge - Wheat Ridge 38084","status":"E","lat":39.7690775,"lon":-105.0809724,"street":"3790 Wadsworth Blvd","city":"Wheat Ridge","state":"CO","zip":"80033","dc_fast_ports":4}
+{"station_id":298646,"name":"Washington Plaza","status":"E","lat":39.87438908894809,"lon":-104.9772507773155,"street":"9774 Washington St","city":"Thornton","state":"CO","zip":"80229","dc_fast_ports":4}
+{"station_id":301722,"name":"Comfort Suites Denver International Airport - Tesla Supercharger","status":"E","lat":39.804158,"lon":-104.770877,"street":"5940 Tower Rd","city":"Denver","state":"CO","zip":"80249","dc_fast_ports":16}
+{"station_id":302205,"name":"Gloss Auto Wash & Detail - Tesla Supercharger","status":"E","lat":40.031564,"lon":-105.257385,"street":"3100 28th St","city":"Boulder","state":"CO","zip":"80301","dc_fast_ports":8}
+{"station_id":302536,"name":"Denver, CO - East 45th Avenue - Tesla Supercharger","status":"E","lat":39.778343,"lon":-104.848559,"street":"12075 E 45th Ave","city":"Denver","state":"CO","zip":"80239","dc_fast_ports":8}
+{"station_id":302537,"name":"Edgewater Public Market - Tesla Supercharger","status":"E","lat":39.748196,"lon":-105.057777,"street":"5505 W 20th Ave","city":"Edgewater","state":"CO","zip":"80214","dc_fast_ports":8}
+{"station_id":303658,"name":"AVON- SHOP & HOP #3","status":"E","lat":39.624996,"lon":-106.506935,"street":"15 Eagle-Vail Rd","city":"Avon","state":"CO","zip":"81620","dc_fast_ports":1}
+{"station_id":306317,"name":"Chanson Plaza","status":"E","lat":39.60919,"lon":-105.08692,"street":"8086 W Bowles Ave","city":"Littleton","state":"CO","zip":"80123","dc_fast_ports":4}
+{"station_id":306338,"name":"FRCIVICCENTER CPE 250 #2","status":"E","lat":39.159912,"lon":-108.730612,"street":"151 N Elm St","city":"Fruita","state":"CO","zip":"81521","dc_fast_ports":1}
+{"station_id":306339,"name":"FRCIVICCENTER CPE 250 #1","status":"E","lat":39.159892,"lon":-108.730656,"street":"151 N Elm St","city":"Fruita","state":"CO","zip":"81521","dc_fast_ports":1}
+{"station_id":306434,"name":"MANITOUSPRINGS HIAWATHA TY3","status":"E","lat":38.858484,"lon":-104.909925,"street":"495 El Paso Blvd","city":"Manitou Springs","state":"CO","zip":"80829","dc_fast_ports":1}
+{"station_id":307461,"name":"2460 48th Ct","status":"E","lat":40.022651,"lon":-105.239367,"street":"2460 48th Ct","city":"Boulder","state":"CO","zip":"80301","dc_fast_ports":4}
+{"station_id":307758,"name":"VOLVO CAR USA BROOMFIELD DC1","status":"E","lat":39.922615,"lon":-105.0911,"street":"525 US-287","city":"Broomfield","state":"CO","zip":"80020","dc_fast_ports":1}
+{"station_id":308212,"name":"VAIL PARKING PL1","status":"E","lat":39.644385,"lon":-106.386459,"street":"395 S Frontage Rd W","city":"Vail","state":"CO","zip":"81657","dc_fast_ports":1}
+{"station_id":308213,"name":"VAIL PARKING PL4","status":"E","lat":39.644278,"lon":-106.38669,"street":"395 S Frontage Rd W","city":"Vail","state":"CO","zip":"81657","dc_fast_ports":1}
+{"station_id":308214,"name":"VAIL PARKING PL2","status":"E","lat":39.644294,"lon":-106.386604,"street":"395 S Frontage Rd W","city":"Vail","state":"CO","zip":"81657","dc_fast_ports":1}
+{"station_id":308215,"name":"VAIL PARKING PL3","status":"E","lat":39.64441,"lon":-106.386679,"street":"395 S Frontage Rd W","city":"Vail","state":"CO","zip":"81657","dc_fast_ports":1}
+{"station_id":308242,"name":"VOLVO CAR USA GRAND JUNCT DC1","status":"E","lat":39.095448,"lon":-108.608587,"street":"621 24 Rd","city":"Grand Junction","state":"CO","zip":"81505","dc_fast_ports":1}
+{"station_id":308369,"name":"VOLVO CAR USA GRAND JUNCT DC2","status":"E","lat":39.095453,"lon":-108.608619,"street":"621 24 Rd","city":"Grand Junction","state":"CO","zip":"81505","dc_fast_ports":1}
+{"station_id":308485,"name":"HION NETWORK GREELEY PL4","status":"E","lat":40.39257,"lon":-104.749012,"street":"4318 Centerplace Drive","city":"Greeley","state":"CO","zip":"80634","dc_fast_ports":1}
+{"station_id":308486,"name":"HION NETWORK GREELEY PL2","status":"E","lat":40.3926,"lon":-104.749021,"street":"4318 Centerplace Dr","city":"Greeley","state":"CO","zip":"80634","dc_fast_ports":1}
+{"station_id":308487,"name":"HION NETWORK GREELEY PL3","status":"E","lat":40.392624,"lon":-104.749006,"street":"4318 Centerplace Drive","city":"Greeley","state":"CO","zip":"80634","dc_fast_ports":1}
+{"station_id":308488,"name":"HION NETWORK GREELEY PL1","status":"E","lat":40.392645,"lon":-104.748997,"street":"4318 Centerplace Drive","city":"Greeley","state":"CO","zip":"80634","dc_fast_ports":1}
+{"station_id":309691,"name":"Sill-Terhar Ford","status":"E","lat":39.918693,"lon":-105.092566,"street":"150 Alter Street","city":"Broomfield","state":"CO","zip":"80020","dc_fast_ports":6}
+{"station_id":311321,"name":"GPM INVESTMENTS 4586 DC2","status":"E","lat":39.914217,"lon":-104.992947,"street":"505 W 120th Ave","city":"Westminster","state":"CO","zip":"80234","dc_fast_ports":1}
+{"station_id":311395,"name":"GPM INVESTMENTS 4586 DC1","status":"E","lat":39.914221,"lon":-104.993051,"street":"505 W 120th Ave","city":"Westminster","state":"CO","zip":"80234","dc_fast_ports":1}
+{"station_id":311929,"name":"PERKINS CHEVROLET GMC","status":"E","lat":37.987774,"lon":-103.542155,"street":"22 EAST FIRST STREET","city":"LA JUNTA","state":"CO","zip":"81050","dc_fast_ports":1}
+{"station_id":312176,"name":"HION NETWORK BURLINGTON DC2","status":"E","lat":39.300363,"lon":-102.278227,"street":"122 Lincoln St","city":"Burlington","state":"CO","zip":"80807","dc_fast_ports":1}
+{"station_id":312258,"name":"HION NETWORK BURLINGTON DC1","status":"E","lat":39.300358,"lon":-102.278238,"street":"122 Lincoln St","city":"Burlington","state":"CO","zip":"80807","dc_fast_ports":1}
+{"station_id":316166,"name":"Lowe's - Tesla Supercharger","status":"E","lat":39.889484,"lon":-104.990442,"street":"261 W 104th Ave","city":"Northglenn","state":"CO","zip":"80234","dc_fast_ports":16}
+{"station_id":316259,"name":"Taxi/TNC Only - DIA Commercial Holding Lot (Denver, CO)","status":"E","lat":39.83876,"lon":-104.67019,"street":"8500 Pena Boulevard","city":"Denver","state":"CO","zip":"80249","dc_fast_ports":8}
+{"station_id":316412,"name":"VOLVO CAR USA SILVERTHORN PL3","status":"E","lat":39.638034,"lon":-106.077133,"street":"715 Blue River Parkway","city":"Silverthorne","state":"CO","zip":"80498","dc_fast_ports":1}
+{"station_id":316413,"name":"VOLVO CAR USA SILVERTHORN PL4","status":"E","lat":39.638023,"lon":-106.077041,"street":"755 Blue River Pkwy","city":"Silverthorne","state":"CO","zip":"80497","dc_fast_ports":1}
+{"station_id":316414,"name":"VOLVO CAR USA SILVERTHORN PL1","status":"E","lat":39.637442,"lon":-106.077561,"street":"715 Blue River Parkway","city":"Silverthorne","state":"CO","zip":"80498","dc_fast_ports":1}
+{"station_id":316415,"name":"VOLVO CAR USA SILVERTHORN PL2","status":"E","lat":39.638024,"lon":-106.076996,"street":"715 Blue River Parkway","city":"Silverthorne","state":"CO","zip":"80498","dc_fast_ports":1}
+{"station_id":317055,"name":"7-ELEVEN, INC. 38083 WMNST PL2","status":"E","lat":39.830443,"lon":-105.023928,"street":"7382 Federal Boulevard","city":"Westminster","state":"CO","zip":"80030","dc_fast_ports":1}
+{"station_id":317056,"name":"7-ELEVEN, INC. 38083 WMNST PL1","status":"E","lat":39.830437,"lon":-105.023957,"street":"7382 Federal Boulevard","city":"Westminster","state":"CO","zip":"80030","dc_fast_ports":1}
+{"station_id":317057,"name":"7-ELEVEN, INC. 38083 WMNST PL4","status":"E","lat":39.83039,"lon":-105.023927,"street":"7382 Federal Boulevard","city":"Westminster","state":"CO","zip":"80030","dc_fast_ports":1}
+{"station_id":317058,"name":"7-ELEVEN, INC. 38083 WMNST PL3","status":"E","lat":39.830389,"lon":-105.023953,"street":"7382 Federal Boulevard","city":"Westminster","state":"CO","zip":"80030","dc_fast_ports":1}
+{"station_id":319923,"name":"7887 W Tufts Ave","status":"E","lat":39.633356,"lon":-105.085234,"street":"7887 W Tufts Ave","city":"Denver","state":"CO","zip":"80123","dc_fast_ports":7}
+{"station_id":319985,"name":"VOLVO CAR USA BROOMFIELD DC2","status":"E","lat":39.922584,"lon":-105.091098,"street":"525 US-287","city":"Broomfield","state":"CO","zip":"80020","dc_fast_ports":1}
+{"station_id":320249,"name":"CITY OF ASPEN MONARCH ST DCFC","status":"E","lat":39.191446,"lon":-106.820154,"street":"1 N Monarch St","city":"Aspen","state":"CO","zip":"81611","dc_fast_ports":1}
+{"station_id":320261,"name":"YMCA - EPC CAMPER HUB","status":"E","lat":39.98478,"lon":-105.92875,"street":"Co Rd 5362","city":"Granby","state":"CO","zip":"80447","dc_fast_ports":1}
+{"station_id":320689,"name":"La Veta Country Store","status":"E","lat":37.512021192836,"lon":-105.00830410475,"street":"200 N Main St","city":"La Veta","state":"CO","zip":"81055","dc_fast_ports":2}
+{"station_id":320867,"name":"Phillips 66 Castle Pines Pkwy","status":"E","lat":39.47252,"lon":-104.875677,"street":"7610 N Debbie Ln","city":"Castle Pines","state":"CO","zip":"80104","dc_fast_ports":4}
+{"station_id":321140,"name":"First Southwest Bank - Tesla Supercharger","status":"E","lat":37.46734,"lon":-105.868573,"street":"715 6th St","city":"Alamosa","state":"CO","zip":"81101","dc_fast_ports":8}
+{"station_id":321337,"name":"VOLVO CAR USA GRAND JUNCT DC3","status":"E","lat":39.095452,"lon":-108.608652,"street":"621 24 Rd","city":"Grand Junction","state":"CO","zip":"81505","dc_fast_ports":1}
+{"station_id":321346,"name":"VOLVO CAR USA GRAND JUNCT DC4","status":"E","lat":39.095457,"lon":-108.608683,"street":"2398 Patterson Rd","city":"Grand Junction","state":"CO","zip":"81505","dc_fast_ports":1}
+{"station_id":321519,"name":"7649 Rea Pkwy","status":"E","lat":40.478386,"lon":-104.981845,"street":"7649 Rea Pkwy","city":"Fort Collins","state":"CO","zip":"80528","dc_fast_ports":2}
+{"station_id":322404,"name":"7-ELEVEN, INC. 32990PUEBLO PL2","status":"E","lat":38.306566,"lon":-104.614708,"street":"3522 North Elizabeth Street","city":"Pueblo","state":"CO","zip":"81008","dc_fast_ports":1}
+{"station_id":322405,"name":"7-ELEVEN, INC. 32990PUEBLO PL1","status":"E","lat":38.306549,"lon":-104.61469,"street":"3522 North Elizabeth Street","city":"Pueblo","state":"CO","zip":"81008","dc_fast_ports":1}
+{"station_id":323339,"name":"VOLVO CAR USA ID SPRINGS DC1","status":"E","lat":39.742315,"lon":-105.497615,"street":"2902 Colorado Blvd","city":"Idaho Springs","state":"CO","zip":"80452","dc_fast_ports":1}
+{"station_id":323340,"name":"VOLVO CAR USA ID SPRINGS DC2","status":"E","lat":39.742329,"lon":-105.497559,"street":"2902 Colorado Blvd","city":"Idaho Springs","state":"CO","zip":"80452","dc_fast_ports":1}
+{"station_id":323345,"name":"VOLVO CAR USA ID SPRINGS DC4","status":"E","lat":39.742304,"lon":-105.497509,"street":"2902 Colorado Blvd","city":"Idaho Springs","state":"CO","zip":"80452","dc_fast_ports":1}
+{"station_id":323346,"name":"VOLVO CAR USA ID SPRINGS DC3","status":"E","lat":39.74231,"lon":-105.497539,"street":"2902 Colorado Blvd","city":"Idaho Springs","state":"CO","zip":"80452","dc_fast_ports":1}
+{"station_id":325506,"name":"Simon Denver Premium Outlets","status":"E","lat":39.94579,"lon":-104.98402,"street":"13801 Grant St","city":"Thornton","state":"CO","zip":"80229","dc_fast_ports":8}
+{"station_id":326166,"name":"Sonic Drive-In - Tesla Supercharger","status":"E","lat":39.522794,"lon":-107.774531,"street":"675 Wapiti Ct","city":"Rifle","state":"CO","zip":"81650","dc_fast_ports":12}
+{"station_id":326593,"name":"Alta Convenience, Center","status":"E","lat":37.748417,"lon":-106.111854,"street":"2006 E 8th St","city":"Center","state":"CO","zip":"81125","dc_fast_ports":4}
+{"station_id":326712,"name":"CORE SEDALIA DEER TRAIL1","status":"E","lat":39.613632,"lon":-104.045337,"street":"555 2nd Ave","city":"Deer Trail","state":"CO","zip":"80105","dc_fast_ports":1}
+{"station_id":326713,"name":"CORE SEDALIA DEER TRAIL2","status":"E","lat":39.613657,"lon":-104.045309,"street":"555 2nd Ave","city":"Deer Trail","state":"CO","zip":"80105","dc_fast_ports":1}
+{"station_id":327026,"name":"Turner Automotive","status":"E","lat":38.487213,"lon":-107.852197,"street":"2262 E MAIN","city":"MONTROSE","state":"CO","zip":"81401","dc_fast_ports":1}
+{"station_id":327206,"name":"38351 PWR MGMT 38351 CMRCE PL1","status":"E","lat":39.914076,"lon":-104.809677,"street":"15200 E 120th Ave","city":"Commerce City","state":"CO","zip":"80603","dc_fast_ports":1}
+{"station_id":327207,"name":"38351 PWR MGMT 38351 CMRCE PL2","status":"E","lat":39.914084,"lon":-104.809642,"street":"15200 E 120th Ave","city":"Commerce City","state":"CO","zip":"80603","dc_fast_ports":1}
+{"station_id":327208,"name":"38351 PWR MGMT 38351 CMRCE PL3","status":"E","lat":39.914074,"lon":-104.809602,"street":"15200 E 120th Ave","city":"Commerce City","state":"CO","zip":"80603","dc_fast_ports":1}
+{"station_id":327209,"name":"38351 PWR MGMT 38351 CMRCE PL4","status":"E","lat":39.914086,"lon":-104.809567,"street":"15200 E 120th Ave","city":"Commerce City","state":"CO","zip":"80603","dc_fast_ports":1}
+{"station_id":327546,"name":"CORE SEDALIA BAILEY1","status":"E","lat":39.407767,"lon":-105.489638,"street":"59865 US Hwy 285","city":"Bailey","state":"CO","zip":"80421","dc_fast_ports":1}
+{"station_id":327547,"name":"CORE SEDALIA BAILEY2","status":"E","lat":39.407766,"lon":-105.489598,"street":"59865 US Hwy 285","city":"Bailey","state":"CO","zip":"80421","dc_fast_ports":1}
+{"station_id":328253,"name":"Sangre de Cristo Arts & Conference Center","status":"E","lat":38.2691,"lon":-104.606,"street":"210 N Santa Fe Ave","city":"Pueblo","state":"CO","zip":"81003","dc_fast_ports":2}
+{"station_id":328292,"name":"BRECK XEO BRECKENRDG PL2","status":"E","lat":39.482199,"lon":-106.042752,"street":"103 S Harris Street","city":"Breckenridge","state":"CO","zip":"80424","dc_fast_ports":1}
+{"station_id":328305,"name":"BRECK XEO BRECKENRDG PL1","status":"E","lat":39.482213,"lon":-106.042813,"street":"103 S Harris Street","city":"Breckenridge","state":"CO","zip":"80424","dc_fast_ports":1}
+{"station_id":328887,"name":"Drake Tower Partners - Tesla Supercharger","status":"E","lat":39.817907,"lon":-104.773319,"street":"6691 Tower Rd","city":"Denver","state":"CO","zip":"80249","dc_fast_ports":8}
+{"station_id":329355,"name":"TSC CPE250","status":"E","lat":38.136052,"lon":-105.444769,"street":"612 Main St","city":"Silver Cliff","state":"CO","zip":"81252","dc_fast_ports":1}
+{"station_id":330979,"name":"Buc-ee's Johnstown - Tesla Supercharger","status":"E","lat":40.333878,"lon":-104.983113,"street":"5201 Nugget Rd","city":"Johnstown","state":"CO","zip":"80534","dc_fast_ports":12}
+{"station_id":331248,"name":"QT CHARGERS 4221-STATION 2","status":"E","lat":39.679047,"lon":-104.913944,"street":"6447 E Evans Ave","city":"Denver","state":"CO","zip":"80222","dc_fast_ports":1}
+{"station_id":331249,"name":"QT CHARGERS 4221-STATION 1","status":"E","lat":39.679045,"lon":-104.913853,"street":"6447 E Evans Ave","city":"Denver","state":"CO","zip":"80222","dc_fast_ports":1}
+{"station_id":331292,"name":"FAIRGROUNDSEV DELTAFAIRGROUND","status":"E","lat":38.79832,"lon":-107.715348,"street":"403 Fair Grounds","city":"Hotchkiss","state":"CO","zip":"81419","dc_fast_ports":1}
+{"station_id":331441,"name":"Alliance Center","status":"E","lat":39.75135489269932,"lon":-105.0011828033945,"street":"1536 Wynkoop Street","city":"Denver","state":"CO","zip":"80202","dc_fast_ports":2}
+{"station_id":332130,"name":"SCVHISTSOC PIONEER TOWN 1","status":"E","lat":38.897064,"lon":-107.926205,"street":"388 S Grand Mesa Dr","city":"Cedaredge","state":"CO","zip":"81413","dc_fast_ports":1}
+{"station_id":332424,"name":"San Isabel DCFC","status":"E","lat":37.96197,"lon":-104.79369,"street":"8900 Interstate 25","city":"Rye","state":"CO","zip":"81069","dc_fast_ports":2}
+{"station_id":334038,"name":"Peak Kia Chapel Hills","status":"E","lat":38.95402129999999,"lon":-104.796876927951,"street":"1560 Auto Mall Loop","city":"Colorado Springs","state":"CO","zip":"80920","dc_fast_ports":2}
+{"station_id":334040,"name":"Planet Honda","status":"E","lat":39.72983155,"lon":-105.1771025,"street":"15701 W Colfax Ave","city":"Golden","state":"CO","zip":"80401","dc_fast_ports":4}
+{"station_id":334149,"name":"King Loveland","status":"E","lat":40.43529,"lon":-104.99734,"street":"4175 Byrd Dr","city":"Loveland","state":"CO","zip":"80538","dc_fast_ports":2}
+{"station_id":334257,"name":"Tynans Volkswagon","status":"E","lat":39.70333249999999,"lon":-104.8652551,"street":"700 S Havana St","city":"Aurora","state":"CO","zip":"80012","dc_fast_ports":6}
+{"station_id":346472,"name":"Fisher Auto","status":"E","lat":40.0160755009895,"lon":-105.2116366901603,"street":"6025 Arapahoe Road","city":"Boulder","state":"CO","zip":"80303","dc_fast_ports":6}
+{"station_id":346715,"name":"AURORA, CO 22194 AURA PL1","status":"E","lat":39.739845,"lon":-104.819694,"street":"14490 East Colfax Avenue","city":"Aurora","state":"CO","zip":"80011","dc_fast_ports":1}
+{"station_id":346716,"name":"AURORA, CO 22194 AURA PL2","status":"E","lat":39.739825,"lon":-104.819707,"street":"14490 East Colfax Avenue","city":"Aurora","state":"CO","zip":"80011","dc_fast_ports":1}
+{"station_id":346718,"name":"AURORA, CO 22194 AURA PL3","status":"E","lat":39.739831,"lon":-104.819772,"street":"14490 E Colfax Ave","city":"Aurora","state":"CO","zip":"80011","dc_fast_ports":1}
+{"station_id":346719,"name":"AURORA, CO 22194 AURA PL4","status":"E","lat":39.739849,"lon":-104.819795,"street":"14490 E Colfax Ave","city":"Aurora","state":"CO","zip":"80011","dc_fast_ports":1}
+{"station_id":346788,"name":"GUNNISON GUNNISON PL1","status":"E","lat":38.544888,"lon":-106.9251,"street":"202 E Tomichi Ave","city":"Gunnison","state":"CO","zip":"81230","dc_fast_ports":1}
+{"station_id":346789,"name":"GUNNISON GUNNISON PL2","status":"E","lat":38.54488,"lon":-106.925059,"street":"202 E Tomichi Ave","city":"Gunnison","state":"CO","zip":"81230","dc_fast_ports":1}
+{"station_id":346920,"name":"Transwest","status":"E","lat":39.872100363,"lon":-104.89828015,"street":"7911 E 96th Ave","city":"Henderson","state":"CO","zip":"80640","dc_fast_ports":2}
+{"station_id":348009,"name":"John Elway Cadillac Of Park Meadows","status":"E","lat":39.565244,"lon":-104.892998,"street":"8201 PARKWAY DR","city":"LONE TREE","state":"CO","zip":"80124","dc_fast_ports":1}
+{"station_id":349042,"name":"DELTA LIBRARY 1 PUBLIC PARKING","status":"E","lat":38.739016,"lon":-108.070044,"street":"124 East 6th Street","city":"Delta","state":"CO","zip":"81416","dc_fast_ports":2}
+{"station_id":349914,"name":"Planet Hyundai","status":"E","lat":39.73047059,"lon":-105.1758033,"street":"15601 W Colfax","city":"Golden","state":"CO","zip":"80401","dc_fast_ports":2}
+{"station_id":350458,"name":"Conoco Gas Station - Tesla Supercharger","status":"E","lat":39.505696,"lon":-106.14114,"street":"50 Frontage Rd","city":"Frisco","state":"CO","zip":"80443","dc_fast_ports":8}
+{"station_id":350871,"name":"CORE SEDALIA PALMER LAKE DC1","status":"E","lat":39.123092,"lon":-104.914032,"street":"10 Primrose St","city":"Palmer Lake","state":"CO","zip":"80133","dc_fast_ports":1}
+{"station_id":352269,"name":"CORE SEDALIA PALMER LAKE DC2","status":"E","lat":39.123063,"lon":-104.914042,"street":"10 Primrose St","city":"Palmer Lake","state":"CO","zip":"80133","dc_fast_ports":1}
+{"station_id":352985,"name":"CHEVY1 CPE250-1","status":"E","lat":38.449067,"lon":-105.206027,"street":"236 N Raynolds Ave","city":"Cañon City","state":"CO","zip":"81212","dc_fast_ports":1}
+{"station_id":353885,"name":"STEVINSON HYUND CPE250 1","status":"E","lat":40.120138,"lon":-104.976699,"street":"8208 Raspberry Way","city":"Longmont","state":"CO","zip":"80504","dc_fast_ports":1}
+{"station_id":354371,"name":"Phillips 66 Swede Gulch Rd","status":"E","lat":39.699163,"lon":-105.33021,"street":"903 Swede Gulch Rd","city":"Golden","state":"CO","zip":"80439","dc_fast_ports":4}
+{"station_id":354781,"name":"STEVINSON HYUND CPE250 2","status":"E","lat":40.119778,"lon":-104.978471,"street":"8177 Raspberry Way","city":"Longmont","state":"CO","zip":"80504","dc_fast_ports":1}
+{"station_id":355780,"name":"CDJR CANON CITY EXPP PL","status":"E","lat":38.448221,"lon":-105.18958,"street":"3151 US-50","city":"Cañon City","state":"CO","zip":"81212","dc_fast_ports":2}
+{"station_id":355810,"name":"Phillips 66 Federal Blvd","status":"E","lat":39.65328,"lon":-105.025197,"street":"3501 S Federal Blvd","city":"Sheridan","state":"CO","zip":"80110","dc_fast_ports":4}
+{"station_id":356086,"name":"CircleK - Longmont I-25, CO","status":"E","lat":40.16012,"lon":-104.98052,"street":"10963 W I-25 Frontage Rd","city":"Longmont","state":"CO","zip":"80504","dc_fast_ports":4}
+{"station_id":356335,"name":"Niwot- Cottonwood Square Shopping Center","status":"E","lat":40.0705059,"lon":-105.2043652,"street":"7960 Niwot Rd","city":"Niwot","state":"CO","zip":"80503","dc_fast_ports":4}
+{"station_id":357135,"name":"CO XEO MONTE VISTA PL1","status":"E","lat":37.580284,"lon":-106.145746,"street":"119 Jefferson St","city":"Monte Vista","state":"CO","zip":"81144","dc_fast_ports":1}
+{"station_id":357136,"name":"CO XEO MONTE VISTA PL2","status":"E","lat":37.580285,"lon":-106.145774,"street":"119 Jefferson St","city":"Monte Vista","state":"CO","zip":"81144","dc_fast_ports":1}
+{"station_id":357137,"name":"CO XEO MONTE VISTA PL3","status":"E","lat":37.580286,"lon":-106.145843,"street":"119 Jefferson St","city":"Monte Vista","state":"CO","zip":"81144","dc_fast_ports":1}
+{"station_id":357138,"name":"CO XEO MONTE VISTA PL4","status":"E","lat":37.580182,"lon":-106.145757,"street":"119 Jefferson St","city":"Monte Vista","state":"CO","zip":"81144","dc_fast_ports":1}
+{"station_id":357500,"name":"FAIRGROUNDSEV STATION 1","status":"E","lat":38.703501,"lon":-107.612039,"street":"528 CO-92","city":"Crawford","state":"CO","zip":"81415","dc_fast_ports":1}
+{"station_id":357640,"name":"CTBC ABB STATION 1","status":"E","lat":40.023333,"lon":-105.241695,"street":"2465 48th Ct","city":"Boulder","state":"CO","zip":"80301","dc_fast_ports":1}
+{"station_id":357878,"name":"GPM INVESTMENTS 4587 DC2","status":"E","lat":40.545555,"lon":-105.076358,"street":"3038 S College Ave","city":"Fort Collins","state":"CO","zip":"80525","dc_fast_ports":1}
+{"station_id":357879,"name":"GPM INVESTMENTS 4587 DC1","status":"E","lat":40.545527,"lon":-105.076361,"street":"3038 S College Ave","city":"Fort Collins","state":"CO","zip":"80525","dc_fast_ports":1}
+{"station_id":358424,"name":"Interstate Ford","status":"E","lat":40.0862385,"lon":-104.976377,"street":"120 Laura Court","city":"Dacono","state":"CO","zip":"80514","dc_fast_ports":4}
+{"station_id":361737,"name":"Red Noland Cadillac","status":"E","lat":38.820286,"lon":-104.837494,"street":"990 MOTOR CITY DR","city":"COLORADO SPRINGS","state":"CO","zip":"80905","dc_fast_ports":3}
+{"station_id":371679,"name":"Costco Denver (Denver, CO)","status":"E","lat":39.78044,"lon":-104.79612,"street":"4717 Airport Way","city":"Denver","state":"CO","zip":"80239","dc_fast_ports":6}
+{"station_id":372394,"name":"GPM INVESTMENTS 4581 DC1","status":"E","lat":39.638852,"lon":-104.809493,"street":"15303 E Quincy Ave","city":"Aurora","state":"CO","zip":"80015","dc_fast_ports":1}
+{"station_id":372447,"name":"GPM INVESTMENTS 4588 DC 2","status":"E","lat":38.776284,"lon":-104.814255,"street":"715 Cheyenne Meadows Rd","city":"Colorado Springs","state":"CO","zip":"80906","dc_fast_ports":1}
+{"station_id":372448,"name":"GPM INVESTMENTS 4588 DC 1","status":"E","lat":38.776292,"lon":-104.814265,"street":"715 Cheyenne Meadows Rd","city":"Colorado Springs","state":"CO","zip":"80906","dc_fast_ports":1}
+{"station_id":372755,"name":"GPM INVESTMENTS 4581 DC2","status":"E","lat":39.638854,"lon":-104.809522,"street":"15303 E Quincy Ave","city":"Aurora","state":"CO","zip":"80015","dc_fast_ports":1}
+{"station_id":373056,"name":"King Soopers Denver #123","status":"E","lat":39.7590284,"lon":-104.8663368,"street":"10406 Martin Luther King Blvd","city":"Denver","state":"CO","zip":"80238","dc_fast_ports":4}
+{"station_id":373980,"name":"Durango Ford","status":"E","lat":37.2301861,"lon":-107.860099,"street":"1200 Carbon Jct a","city":"Durango","state":"CO","zip":"81301","dc_fast_ports":4}
+{"station_id":374987,"name":"Shopping Center - Tesla Supercharger","status":"E","lat":39.643927,"lon":-106.888304,"street":"150 Cooley Mesa Rd","city":"Gypsum","state":"CO","zip":"81637","dc_fast_ports":8}
+{"station_id":375807,"name":"Taubman Cherry Creek Mall (Denver, CO)","status":"E","lat":39.71645,"lon":-104.95027,"street":"3000 E 1st Ave","city":"Denver","state":"CO","zip":"80206","dc_fast_ports":6}
+{"station_id":375836,"name":"AC Hotel - Tesla Supercharger","status":"E","lat":39.591252,"lon":-106.096826,"street":"1202 Summit Blvd","city":"Frisco","state":"CO","zip":"80443","dc_fast_ports":12}
+{"station_id":376430,"name":"King Longmont","status":"E","lat":40.15995473688722,"lon":-105.0337907225002,"street":"1415 Vista View Drive","city":"Longmont","state":"CO","zip":"80504","dc_fast_ports":2}
+{"station_id":376432,"name":"Winslow BMW","status":"E","lat":38.91299695731771,"lon":-104.814893757105,"street":"5845 N Nevada Ave.","city":"Colorado Springs","state":"CO","zip":"80918","dc_fast_ports":2}
+{"station_id":376468,"name":"City of Sheridan","status":"E","lat":39.64186979999999,"lon":-105.026781,"street":"4101 S Federal Blvd","city":"Sheridan","state":"CO","zip":"80110","dc_fast_ports":4}
+{"station_id":376469,"name":"Daniels Long Chevrolet","status":"E","lat":38.8179018,"lon":-104.8405368,"street":"670 Automotive Dr","city":"Colorado Springs","state":"CO","zip":"80905","dc_fast_ports":2}
+{"station_id":376508,"name":"Emich Chevrolet","status":"E","lat":39.6797311,"lon":-105.0825938,"street":"2033 S Wadsworth Blvd","city":"Lakewood","state":"CO","zip":"80227","dc_fast_ports":4}
+{"station_id":384835,"name":"BOA COW-066 (Highlands Ranch, CO)","status":"E","lat":39.54763,"lon":-105.00266,"street":"1112 CPL Max Donahue Ln","city":"Highlands Ranch","state":"CO","zip":"80129","dc_fast_ports":4}
+{"station_id":387230,"name":"TOSV TOWN HALL DCFC","status":"E","lat":39.211397,"lon":-106.947514,"street":"130 Kearns Rd","city":"Snowmass Village","state":"CO","zip":"81615","dc_fast_ports":1}
+{"station_id":388037,"name":"LARIMERCOUNTY 200OAK-1","status":"E","lat":40.586121,"lon":-105.079458,"street":"200 W Oak St","city":"Fort Collins","state":"CO","zip":"80521","dc_fast_ports":2}
+{"station_id":389045,"name":"Pilot Travel Center 1110","status":"E","lat":39.05569,"lon":-104.85352,"street":"15455 Terrazzo Drive","city":"Monument","state":"CO","zip":"80921","dc_fast_ports":4}
+{"station_id":389570,"name":"US Bank 1280 S. Federal Blvd","status":"E","lat":39.693350227128,"lon":-105.024412032361,"street":"1280 S Federal Blvd","city":"Denver","state":"CO","zip":"80219","dc_fast_ports":4}
+{"station_id":389995,"name":"CHIPOTLE TOWER 01","status":"E","lat":39.797009,"lon":-104.771028,"street":"5560 Tower Rd","city":"Denver","state":"CO","zip":"80249","dc_fast_ports":1}
+{"station_id":389996,"name":"CHIPOTLE TOWER 02","status":"E","lat":39.796908,"lon":-104.771016,"street":"5560 Tower Rd","city":"Denver","state":"CO","zip":"80249","dc_fast_ports":1}
+{"station_id":390198,"name":"7Charge - Denver 41337","status":"E","lat":39.70732,"lon":-105.0255,"street":"501 S Federal Blvd","city":"Denver","state":"CO","zip":"80219","dc_fast_ports":2}
+{"station_id":390261,"name":"7Charge - Denver 34741","status":"E","lat":39.82506,"lon":-104.77099,"street":"7080 Tower Rd","city":"Denver","state":"CO","zip":"80249","dc_fast_ports":3}
+{"station_id":390286,"name":"Parkway Promenade - Tesla Supercharger","status":"E","lat":40.15317,"lon":-105.106784,"street":"700 Ken Pratt Blvd","city":"Longmont","state":"CO","zip":"80501","dc_fast_ports":12}
+{"station_id":390335,"name":"Katie's Korner - Tesla Supercharger","status":"E","lat":38.763989,"lon":-102.790896,"street":"202 Church St","city":"Kit Carson","state":"CO","zip":"80825","dc_fast_ports":8}
+{"station_id":390495,"name":"Residence Inn Arvada Denver West - Tesla Supercharger","status":"E","lat":39.797602,"lon":-105.078559,"street":"7360 W 56th Ave","city":"Arvada","state":"CO","zip":"80002","dc_fast_ports":8}
+{"station_id":390506,"name":"Target - Tesla Supercharger","status":"E","lat":39.548112,"lon":-105.005499,"street":"1265 Sergeant Jon Stiles Dr","city":"Highlands Ranch","state":"CO","zip":"80129","dc_fast_ports":16}
+{"station_id":390962,"name":"Travel Stop - Seibert","status":"E","lat":39.292279,"lon":-102.875371,"street":"17507 CO-59","city":"Seibert","state":"CO","zip":"80834","dc_fast_ports":4}
+{"station_id":391219,"name":"Salida, CO","status":"E","lat":38.5365568,"lon":-105.9945438,"street":"232 G Street","city":"Salida","state":"CO","zip":"81201","dc_fast_ports":4}
+{"station_id":391232,"name":"Montrose, CO","status":"E","lat":38.445275,"lon":-107.868748,"street":"3480 Wolverine Drive","city":"Montrose","state":"CO","zip":"81401","dc_fast_ports":6}
+{"station_id":391233,"name":"Grand Junction, CO","status":"E","lat":39.090546,"lon":-108.6040683,"street":"2424 US Highway 6","city":"Grand Junction","state":"CO","zip":"81505","dc_fast_ports":6}
+{"station_id":391272,"name":"Del Norte, CO","status":"E","lat":37.6773875,"lon":-106.3442069,"street":"1215 Grand Avenue","city":"Del Norte","state":"CO","zip":"81132","dc_fast_ports":6}
+{"station_id":391332,"name":"Broomfield, CO","status":"E","lat":39.93457129943604,"lon":-105.1305014490556,"street":"1 Flatiron Crossing","city":"Broomfield","state":"CO","zip":"80021","dc_fast_ports":6}
+{"station_id":391343,"name":"Flagler, CO","status":"E","lat":39.2870126,"lon":-103.0610346,"street":"17044 County Road 5","city":"Flagler","state":"CO","zip":"80815","dc_fast_ports":6}
+{"station_id":395247,"name":"1212 Motor City Drive","status":"E","lat":38.817071,"lon":-104.834035,"street":"1212 Motor City Drive","city":"Colorado Springs","state":"CO","zip":"80905","dc_fast_ports":2}
+{"station_id":395672,"name":"PITKIN COUNTY PUB WORKS PL-1","status":"E","lat":39.225411,"lon":-106.864362,"street":"76 Service Center Rd","city":"Aspen","state":"CO","zip":"81611","dc_fast_ports":2}
+{"station_id":397441,"name":"CircleK - Monument, CO","status":"E","lat":39.05703,"lon":-104.84432,"street":"1190 W Baptist Rd","city":"Monument","state":"CO","zip":"80132","dc_fast_ports":3}
+{"station_id":397443,"name":"CircleK - Broomfield, CO","status":"E","lat":39.92166,"lon":-105.09124,"street":"425 W Highway 287","city":"Broomfield","state":"CO","zip":"80020","dc_fast_ports":3}
+{"station_id":397444,"name":"CircleK - Broomfield, CO","status":"E","lat":39.92166,"lon":-105.09124,"street":"425 W Highway 287","city":"Broomfield","state":"CO","zip":"80020","dc_fast_ports":1}
+{"station_id":397448,"name":"CircleK - Aurora","status":"E","lat":39.71152,"lon":-104.8279,"street":"298 S Potomac St","city":"Aurora","state":"CO","zip":"80012","dc_fast_ports":4}
+{"station_id":397839,"name":"LAKEWOOD FORD PL2","status":"E","lat":39.72692,"lon":-105.127502,"street":"11595 West 6th Avenue","city":"Lakewood","state":"CO","zip":"80215","dc_fast_ports":2}
+{"station_id":397840,"name":"LAKEWOOD FORD PL1","status":"E","lat":39.726714,"lon":-105.127503,"street":"11595 West 6th Avenue","city":"Lakewood","state":"CO","zip":"80215","dc_fast_ports":2}
+{"station_id":398001,"name":"Safeway - Tesla Supercharger","status":"E","lat":37.349668,"lon":-108.566182,"street":"1510 E Main St","city":"Cortez","state":"CO","zip":"81321","dc_fast_ports":8}
+{"station_id":398284,"name":"MB THORNTON 1","status":"E","lat":39.956414,"lon":-104.984072,"street":"14384 Lincoln St","city":"Thornton","state":"CO","zip":"80023","dc_fast_ports":1}
+{"station_id":398285,"name":"MB THORNTON 2","status":"E","lat":39.95639,"lon":-104.983965,"street":"14384 Lincoln St","city":"Thornton","state":"CO","zip":"80023","dc_fast_ports":1}
+{"station_id":398286,"name":"MB THORNTON 3-4","status":"E","lat":39.95642,"lon":-104.98385,"street":"14384 Lincoln St","city":"Thornton","state":"CO","zip":"80023","dc_fast_ports":2}
+{"station_id":398287,"name":"MB THORNTON 5-6","status":"E","lat":39.956397,"lon":-104.983727,"street":"14384 Lincoln St","city":"Thornton","state":"CO","zip":"80023","dc_fast_ports":2}
+{"station_id":398288,"name":"MB THORNTON 7-8","status":"E","lat":39.956398,"lon":-104.983642,"street":"14384 Lincoln St","city":"Thornton","state":"CO","zip":"80023","dc_fast_ports":2}
+{"station_id":398289,"name":"MB THORNTON 9-10","status":"E","lat":39.95642,"lon":-104.983512,"street":"14384 Lincoln St","city":"Thornton","state":"CO","zip":"80023","dc_fast_ports":2}
+{"station_id":398468,"name":"H Mart - Tesla Supercharger","status":"E","lat":39.666657,"lon":-104.862544,"street":"2751 S Parker Rd","city":"Aurora","state":"CO","zip":"80014","dc_fast_ports":16}
+{"station_id":400101,"name":"Courtesy Motor Company.","status":"E","lat":39.57964500960507,"lon":-104.9875575350759,"street":"7590 South Broadway","city":"Littleton","state":"CO","zip":"80122","dc_fast_ports":1}
+{"station_id":400186,"name":"Pilot Travel Center 1382","status":"E","lat":40.1042226,"lon":-104.6024884,"street":"7044 County Rd 49","city":"Hudson","state":"CO","zip":"80642","dc_fast_ports":4}
+{"station_id":400669,"name":"Denver Metro Electric","status":"E","lat":39.729476,"lon":-105.02019,"street":"2635 W 8th Ave","city":"Denver","state":"CO","zip":"80204","dc_fast_ports":2}
+{"station_id":400671,"name":"The Faricy Boys Automotive","status":"E","lat":38.52395,"lon":-105.99323,"street":"931 US-50","city":"Salida","state":"CO","zip":"81201","dc_fast_ports":4}
+{"station_id":400672,"name":"The Faricy Boys Chrysler Jeep","status":"E","lat":38.938281,"lon":-104.736769,"street":"4950 New Car Dr","city":"Colorado Springs","state":"CO","zip":"80923","dc_fast_ports":2}
+{"station_id":400673,"name":"The Faricy Boys Ford","status":"E","lat":38.44864,"lon":-105.2106,"street":"2501 Fremont Dr","city":"Canon City","state":"CO","zip":"81212","dc_fast_ports":4}
+{"station_id":404765,"name":"Pilot Travel Center 592 - eXtend","status":"E","lat":39.11254,"lon":-108.64817,"street":"2195 Hwy 6 And 50","city":"Grand Junction","state":"CO","zip":"81505","dc_fast_ports":4}
+{"station_id":404816,"name":"CORE SEDALIA FRANKTOWN_DC2","status":"E","lat":39.391841,"lon":-104.752596,"street":"2050 North Highway 83","city":"Franktown","state":"CO","zip":"80116","dc_fast_ports":1}
+{"station_id":404817,"name":"CORE SEDALIA FRANKTOWN_DC1","status":"E","lat":39.3919,"lon":-104.752598,"street":"2050 North Highway 83","city":"Franktown","state":"CO","zip":"80116","dc_fast_ports":1}
+{"station_id":405370,"name":"Flying J 621","status":"E","lat":39.275484,"lon":-103.708543,"street":"2495 Williams Ave","city":"Limon","state":"CO","zip":"80828","dc_fast_ports":4}
+{"station_id":405675,"name":"Belmar - Tesla Supercharger","status":"E","lat":39.709925,"lon":-105.075441,"street":"7171 W Alaska Dr","city":"Lakewood","state":"CO","zip":"80226","dc_fast_ports":12}
+{"station_id":405726,"name":"Lakewood Cultural Center","status":"E","lat":39.708398,"lon":-105.085201,"street":"470 S Allison Pkwy","city":"Lakewood","state":"CO","zip":"80226","dc_fast_ports":3}
+{"station_id":405853,"name":"BMW of Denver Downtown","status":"E","lat":39.697536,"lon":-104.939707,"street":"BMW of Denver Downtown","city":"Denver","state":"CO","zip":"80246","dc_fast_ports":8}
+{"station_id":416302,"name":"SureStay Plus - Montrose","status":"E","lat":38.4886544,"lon":-107.862285,"street":"1655 E Main St","city":"Montrose","state":"CO","zip":"81401","dc_fast_ports":4}
+{"station_id":416508,"name":"Durango, CO","status":"E","lat":37.238522,"lon":-107.8720592,"street":"40 Turner Drive","city":"Durango","state":"CO","zip":"81303","dc_fast_ports":8}
+{"station_id":416565,"name":"O'Meara Ford","status":"E","lat":39.8834,"lon":-104.991506,"street":"400 West 104Th Avenue","city":"Northglenn","state":"CO","zip":"80234","dc_fast_ports":4}
+{"station_id":416781,"name":"Castle Rock Ford","status":"E","lat":39.357333,"lon":-104.866477,"street":"1404 S Wilcox St","city":"Castle Rock","state":"CO","zip":"80104","dc_fast_ports":4}
+{"station_id":416887,"name":"Lloyd King Center","status":"E","lat":39.81111,"lon":-105.05197,"street":"6350 Sheridan Blvd","city":"Arvada","state":"CO","zip":"80003","dc_fast_ports":6}
+{"station_id":416889,"name":"Buckley Square","status":"E","lat":39.672772,"lon":-104.790706,"street":"17000 E IIiff Ave","city":"Aurora","state":"CO","zip":"80013","dc_fast_ports":6}
+{"station_id":416890,"name":"Ralston Square Shopping Center","status":"E","lat":39.812373,"lon":-105.136323,"street":"12350 W 64th Ave","city":"Arvada","state":"CO","zip":"80004","dc_fast_ports":6}
+{"station_id":416895,"name":"Littleton Square","status":"E","lat":39.61241,"lon":-104.988404,"street":"100 W Littleton Blvd","city":"Littleton","state":"CO","zip":"80120","dc_fast_ports":4}
+{"station_id":416906,"name":"Albertsons Denver #2714","status":"E","lat":39.738231,"lon":-104.91535,"street":"6220 E 14th Ave","city":"Denver","state":"CO","zip":"80220","dc_fast_ports":4}
+{"station_id":416931,"name":"Whole Foods Castle Rock (CSR)","status":"E","lat":39.42251,"lon":-104.87838,"street":"6384 Promenade Pkwy","city":"Castle Rock","state":"CO","zip":"80108","dc_fast_ports":6}
+{"station_id":416946,"name":"Whole Foods Tamarac","status":"E","lat":39.651556,"lon":-104.902229,"street":"7400 E Hampden Ave","city":"Denver","state":"CO","zip":"80231","dc_fast_ports":4}
+{"station_id":417096,"name":"FasCharge 4622 Valero Longmont","status":"E","lat":40.1745645,"lon":-105.1021135,"street":"902 Main Street","city":"Longmont","state":"CO","zip":"80501","dc_fast_ports":2}
+{"station_id":417110,"name":"Best Buy - Tesla Supercharger","status":"E","lat":39.618503,"lon":-105.092489,"street":"5395 S Wadsworth Blvd","city":"Lakewood","state":"CO","zip":"80123","dc_fast_ports":12}
+{"station_id":417308,"name":"Maybell, CO","status":"E","lat":40.51762,"lon":-108.08792,"street":"241 Lowell St","city":"Maybell","state":"CO","zip":"81640","dc_fast_ports":4}
+{"station_id":417408,"name":"CO XEO SEVERANCE 2","status":"E","lat":40.52249,"lon":-104.861931,"street":"7 Timber Ridge Parkway","city":"Severance","state":"CO","zip":"80550","dc_fast_ports":2}
+{"station_id":417409,"name":"CO XEO SEVERANCE 1","status":"E","lat":40.522498,"lon":-104.861891,"street":"7 Timber Ridge Parkway","city":"Severance","state":"CO","zip":"80550","dc_fast_ports":2}
+{"station_id":417662,"name":"CDPHE BLDG B DC2","status":"E","lat":39.703963,"lon":-104.937612,"street":"700 S Ash St","city":"Denver","state":"CO","zip":"80246","dc_fast_ports":1}
+{"station_id":417724,"name":"Sangre De Cristo Art Center","status":"E","lat":38.26928987830065,"lon":-104.6060432779099,"street":"210 N Santa Fe Ave","city":"Pueblo","state":"CO","zip":"81003","dc_fast_ports":4}
+{"station_id":417737,"name":"Circle K - Denver","status":"E","lat":39.81875277,"lon":-104.7717894,"street":"6702 Tower Rd","city":"Denver","state":"CO","zip":"80249","dc_fast_ports":4}
+{"station_id":420257,"name":"GILPIN COUNTY GILPIN LIB L3B","status":"E","lat":39.871719,"lon":-105.466185,"street":"15131 Colorado 119","city":"Black Hawk","state":"CO","zip":"80422","dc_fast_ports":1}
+{"station_id":420258,"name":"GILPIN COUNTY GILPIN LIB L3A","status":"E","lat":39.871706,"lon":-105.466147,"street":"15131 CO-119","city":"Black Hawk","state":"CO","zip":"80422","dc_fast_ports":1}
+{"station_id":420787,"name":"Fruita, CO Rechargery Relay - Kokopelli Blvd","status":"E","lat":39.150788,"lon":-108.737341,"street":"585 Kokopelli Blvd","city":"Fruita","state":"CO","zip":"81521","dc_fast_ports":10}
+{"station_id":421195,"name":"Kroger City Market 440 (Montrose, CO)","status":"E","lat":38.45421,"lon":-107.86488,"street":"16400 S Townsend Ave","city":"Montrose","state":"CO","zip":"81401","dc_fast_ports":6}
+{"station_id":422188,"name":"Lincoln Center - Tesla Supercharger","status":"E","lat":38.871059,"lon":-104.822452,"street":"2727 N Cascade Ave","city":"Colorado Springs","state":"CO","zip":"80907","dc_fast_ports":12}
+{"station_id":422571,"name":"Village Fair Plaza - Tesla Supercharger","status":"E","lat":39.091319,"lon":-108.552589,"street":"2699 Patterson Rd","city":"Grand Junction","state":"CO","zip":"81506","dc_fast_ports":8}
+{"station_id":422935,"name":"YMCA - EPC CFWB DCFC","status":"E","lat":40.341181,"lon":-105.57492,"street":"82 Program Way","city":"Estes Park","state":"CO","zip":"80517","dc_fast_ports":1}
+{"station_id":422986,"name":"Best Western - Tesla Supercharger","status":"E","lat":40.617812,"lon":-103.181031,"street":"125 Overland Trail","city":"Sterling","state":"CO","zip":"80751","dc_fast_ports":8}
+{"station_id":422987,"name":"Idaho Springs Parking I-70 Business","status":"E","lat":39.742736,"lon":-105.5103,"street":"2001 Colorado Blvd","city":"Idaho Springs","state":"CO","zip":"80452","dc_fast_ports":6}
+{"station_id":428659,"name":"Electric Era Charging Station","status":"E","lat":38.8508278,"lon":-106.1392446,"street":"115 Harrison Ave","city":"Buena Vista","state":"CO","zip":"81211","dc_fast_ports":8}
+{"station_id":428701,"name":"MEAD TOWN HALL CPE DC CHARGER1","status":"E","lat":40.235258,"lon":-104.999394,"street":"401 3rd Street","city":"Mead","state":"CO","zip":"80542","dc_fast_ports":1}
+{"station_id":429556,"name":"7Charge - Denver","status":"E","lat":39.78614,"lon":-104.88757,"street":"4922 Willow St","city":"Denver","state":"CO","zip":"80238","dc_fast_ports":4}
+{"station_id":430835,"name":"Cafe India - Tesla Supercharger","status":"E","lat":39.592064,"lon":-104.878402,"street":"6880 S Clinton St","city":"Greenwood Village","state":"CO","zip":"80112","dc_fast_ports":12}
+{"station_id":440469,"name":"Durango Transit Center - Tesla Supercharger","status":"E","lat":37.272031,"lon":-107.883369,"street":"250 W 8th St","city":"Durango","state":"CO","zip":"81301","dc_fast_ports":8}
+{"station_id":445999,"name":"IN-N-OUT HARVESTMOON 01","status":"E","lat":40.151868,"lon":-105.085388,"street":"735 Harvest Moon Dr","city":"Longmont","state":"CO","zip":"80501","dc_fast_ports":1}
+{"station_id":446000,"name":"IN-N-OUT HARVESTMOON 04","status":"E","lat":40.152045,"lon":-105.085266,"street":"735 Harvest Moon Dr","city":"Longmont","state":"CO","zip":"80501","dc_fast_ports":1}
+{"station_id":446001,"name":"IN-N-OUT HARVESTMOON 02","status":"E","lat":40.152054,"lon":-105.085334,"street":"735 Harvest Moon Dr","city":"Longmont","state":"CO","zip":"80501","dc_fast_ports":1}
+{"station_id":446002,"name":"IN-N-OUT HARVESTMOON 03","status":"E","lat":40.15204,"lon":-105.08529,"street":"735 Harvest Moon Dr","city":"Longmont","state":"CO","zip":"80501","dc_fast_ports":1}
+{"station_id":446146,"name":"Milestone Crossing - Tesla Supercharger","status":"E","lat":39.408021,"lon":-104.863036,"street":"4612 Milestone Ln","city":"Castle Rock","state":"CO","zip":"80104","dc_fast_ports":16}
