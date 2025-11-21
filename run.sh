@@ -1,7 +1,23 @@
 #!/bin/bash
-
 set -e
 
+export JAVA_HOME=/usr/lib/jvm/java-17-openjdk
+export PATH=$JAVA_HOME/bin:$PATH
+
 gradle clean build
-echo "Running..."
-gradle run
+
+# Use this block to run on dorado, Im still working on getting it setup
+# spark-submit \
+#   --class chargewise.app.Main \
+#   --master spark://dorado.cs.colostate.edu:20040 \
+#   build/libs/chargewise.jar
+
+# Use this block to run locally, for testing if needed
+spark-submit \
+  --class chargewise.app.Main \
+  --master local[*] \
+  build/libs/chargewise.jar
+
+# Temporary code to check output
+cat Sample.txt
+rm -f Sample.txt
