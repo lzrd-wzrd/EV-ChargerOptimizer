@@ -19,6 +19,9 @@ dependencies {
     // Spark dependencies
     implementation "org.apache.spark:spark-core_2.12:3.5.0"
     implementation "org.apache.spark:spark-sql_2.12:3.5.0"
+    
+    // H3
+    implementation 'com.uber:h3:4.3.2'
 }
 
 application {

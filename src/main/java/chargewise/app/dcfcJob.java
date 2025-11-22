@@ -1,5 +1,9 @@
 package chargewise.app;
 
+import com.uber.h3core.H3Core;
+import org.apache.spark.sql.api.java.UDF2;
+import org.apache.spark.sql.types.DataTypes;
+
 import org.apache.spark.sql.Column;
 import org.apache.spark.sql.Dataset;
 import org.apache.spark.sql.Row;
@@ -19,12 +23,25 @@ import java.nio.file.Paths;
 
 import static org.apache.spark.sql.functions.col;
 import static org.apache.spark.sql.functions.explode;
+import static org.apache.spark.sql.functions.callUDF;
 
-public class NrelConnect {
+public class dcfcJob {
     private static final String NREL_ALL_STATIONS_URL =
             "https://developer.nrel.gov/api/alt-fuel-stations/v1.json";
 
     private static final String NREL_API_KEY = "6AeJGoKV5fNpQjQuPdb3oYovblfwhbLQgUDAhR5Q";
+
+    private static final int H3_RESOLUTION = 8;
+
+    private static final H3Core H3;
+
+    static {
+        try {
+            H3 = H3Core.newInstance();
+        } catch (IOException e) {
+            throw new RuntimeException("Failed to init H3Core", e);
+        }
+    }
 
     public static void run(SparkSession spark) throws Exception {
         String url = NREL_ALL_STATIONS_URL
@@ -60,17 +77,47 @@ public class NrelConnect {
                         col("station.ev_dc_fast_num").alias("dc_fast_ports")
                 );
 
-        long dcfcCount = dcfc.count();
+        // Register H3 UDF
+        H3Core h3 = H3Core.newInstance();
+
+        spark.udf().register(
+                "latLonToH3",
+                new UDF2<Double, Double, String>() {
+                        @Override
+                        public String call(Double lat, Double lon) {
+                                if (lat == null || lon == null) return null;
+                                return H3.latLngToCellAddress(lat, lon, H3_RESOLUTION);
+                        }
+                },
+                DataTypes.StringType
+        );
+
+        Dataset<Row> dcfcH3 = dcfc.withColumn(
+                "h3_cell",
+                callUDF("latLonToH3", col("lat"), col("lon"))
+        );
+
+        long dcfcCount = dcfcH3.count();
+        long h3Cells = dcfcH3.select("h3_cell").distinct().count();
         System.out.println("Number of DC fast charging stations found: " + dcfcCount);
+        System.out.println("Distinct H3 cells at res " + H3_RESOLUTION + ": " + h3Cells);
 
-        dcfc.show(20, false);
+        dcfcH3.show(20, false);
 
-        dcfc.write()
+        // For Spark
+        dcfcH3.write()
                 .mode(SaveMode.Overwrite)
-                .json("output/dcfc_stations");
+                .parquet("output/dcfc_stations_h3");
+        
+        // For debugging
+        dcfcH3.write()
+                .mode(SaveMode.Overwrite)
+                .json("output/debug_dcfc_stations_h3");
 
-        // Check output
-        String msg = "DCFC stations fetched from NREL: " + dcfcCount + "\n";
+        // Output to Sample.txt
+        String msg = "H3 Res: " + H3_RESOLUTION + "\n" 
+                + "CO Stations: " + dcfcCount + "\n"
+                + "CO H3 Cells: " + h3Cells + "\n";
         try (FileWriter fw = new FileWriter("Sample.txt", true)) {
             fw.write(msg);
             fw.close();
