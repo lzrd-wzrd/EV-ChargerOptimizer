@@ -23,7 +23,7 @@ public class Main {
             fw.write(msg);
             fw.close();
 
-            NrelConnect.run(spark);
+            dcfcJob.run(spark);
 
         } catch (Exception e) {
             e.printStackTrace();

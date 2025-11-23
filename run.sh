@@ -17,6 +17,7 @@ spark-submit \
   --class chargewise.app.Main \
   --master "local[*]" \
   --driver-memory 4g \
+  --packages com.uber:h3:4.3.2 \
   build/libs/chargewise.jar
 
 # Temporary code to check output
