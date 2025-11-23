@@ -1,4 +1,0 @@
-Size of dataset: 1000
-H3 Res: 8
-CO Stations: 458
-CO H3 Cells: 298

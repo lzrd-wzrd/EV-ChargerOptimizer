@@ -10,6 +10,10 @@ import org.apache.spark.sql.Row;
 import org.apache.spark.sql.SaveMode;
 import org.apache.spark.sql.SparkSession;
 
+import org.apache.hadoop.conf.Configuration;
+import org.apache.hadoop.fs.FileSystem;
+import org.apache.hadoop.fs.Path;
+
 import java.io.FileWriter;
 import java.io.IOException;
 import java.io.InputStream;
@@ -30,6 +34,8 @@ public class dcfcJob {
             "https://developer.nrel.gov/api/alt-fuel-stations/v1.json";
 
     private static final String NREL_API_KEY = "6AeJGoKV5fNpQjQuPdb3oYovblfwhbLQgUDAhR5Q";
+    private static final String HDFS_JSON_PATH = 
+        "hdfs://dorado.cs.colostate.edu:20040/user/tyseef/nrel_ev_stations.json";
 
     private static final int H3_RESOLUTION = 8;
 
@@ -56,7 +62,8 @@ public class dcfcJob {
 
         String rawJsonPath = "nrel_ev_stations.json";
         fetchFromNrel(url, rawJsonPath);
-        Dataset<Row> raw = spark.read().json(rawJsonPath);
+        copyLocalFileToHDFS(rawJsonPath, HDFS_JSON_PATH);
+        Dataset<Row> raw = spark.read().json(HDFS_JSON_PATH);
 
         Column fuelStationsCol = col("fuel_stations");
         Dataset<Row> exploded = raw.select(explode(fuelStationsCol).alias("station"));
@@ -149,5 +156,17 @@ public class dcfcJob {
             in.transferTo(out);
         }
         
+    }
+
+    private static void copyLocalFileToHDFS(String localPath, String hdfsPath) throws IOException {
+        Configuration conf = new Configuration();
+
+        conf.set("fs.defaultFS", "hdfs://dorado.cs.colostate.edu:20040");
+
+        FileSystem fs = FileSystem.get(conf);
+        Path source = new Path(localPath);
+        Path dest = new Path(hdfsPath);
+
+        fs.copyFromLocalFile(false, true, source, dest);
     }
 }
