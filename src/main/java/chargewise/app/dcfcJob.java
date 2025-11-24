@@ -10,16 +10,19 @@ import org.apache.spark.sql.Row;
 import org.apache.spark.sql.SaveMode;
 import org.apache.spark.sql.SparkSession;
 
+import org.apache.hadoop.conf.Configuration;
+import org.apache.hadoop.fs.FileSystem;
+import org.apache.hadoop.fs.Path;
+import org.apache.hadoop.fs.FSDataOutputStream;
+import org.apache.hadoop.io.IOUtils;
+
 import java.io.FileWriter;
 import java.io.IOException;
 import java.io.InputStream;
-import java.io.OutputStream;
 import java.net.URI;
 import java.net.http.HttpClient;
 import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
-import java.nio.file.Files;
-import java.nio.file.Paths;
 
 import static org.apache.spark.sql.functions.col;
 import static org.apache.spark.sql.functions.explode;
@@ -30,6 +33,14 @@ public class dcfcJob {
             "https://developer.nrel.gov/api/alt-fuel-stations/v1.json";
 
     private static final String NREL_API_KEY = "6AeJGoKV5fNpQjQuPdb3oYovblfwhbLQgUDAhR5Q";
+    private static final String HDFS_BASE_STRING = 
+        "hdfs://dorado.cs.colostate.edu:20040/user/tyseef";
+    private static final String RAW_JSON_PATH = 
+        HDFS_BASE_STRING + "/ev/jsons/nrel_ev_stations.json";
+    private static final String H3_MAIN_PATH = 
+        HDFS_BASE_STRING + "/ev/h3/dcfc_stations_h3";
+    private static final String H3_DEBUG_PATH = 
+        HDFS_BASE_STRING + "/ev/h3/debug_dcfc_stations_h3";
 
     private static final int H3_RESOLUTION = 8;
 
@@ -53,10 +64,11 @@ public class dcfcJob {
                 + "&api_key=" + NREL_API_KEY;
 
         System.out.println("Calling NREL API: " + url);
+        System.out.println("Writing raw JSON to HDFS: " + RAW_JSON_PATH);
 
-        String rawJsonPath = "nrel_ev_stations.json";
-        fetchFromNrel(url, rawJsonPath);
-        Dataset<Row> raw = spark.read().json(rawJsonPath);
+        fetchFromNrelToHDFS(url, RAW_JSON_PATH, spark);
+
+        Dataset<Row> raw = spark.read().json(RAW_JSON_PATH);
 
         Column fuelStationsCol = col("fuel_stations");
         Dataset<Row> exploded = raw.select(explode(fuelStationsCol).alias("station"));
@@ -78,8 +90,6 @@ public class dcfcJob {
                 );
 
         // Register H3 UDF
-        H3Core h3 = H3Core.newInstance();
-
         spark.udf().register(
                 "latLonToH3",
                 new UDF2<Double, Double, String>() {
@@ -107,12 +117,12 @@ public class dcfcJob {
         // For Spark
         dcfcH3.write()
                 .mode(SaveMode.Overwrite)
-                .parquet("output/dcfc_stations_h3");
+                .parquet(H3_MAIN_PATH);
         
         // For debugging
         dcfcH3.write()
                 .mode(SaveMode.Overwrite)
-                .json("output/debug_dcfc_stations_h3");
+                .json(H3_DEBUG_PATH);
 
         // Output to Sample.txt
         String msg = "H3 Res: " + H3_RESOLUTION + "\n" 
@@ -124,10 +134,12 @@ public class dcfcJob {
         }
     }
 
-    private static void fetchFromNrel(String url, String outputPath) throws IOException, InterruptedException {
+    private static void fetchFromNrelToHDFS(
+        String url, String hdfsPath, SparkSession spark) throws IOException, InterruptedException {
         /***
          * Fetches DCFC data from Nrel
          * Outputs to JSON: nrel_ev_stations.json
+         * Writes JSON to HDFS
          */
         HttpClient client = HttpClient.newHttpClient();
 
@@ -144,10 +156,19 @@ public class dcfcJob {
             throw new IOException("NREL API request failed. HTTP " + status);
         }
 
-        try (InputStream in = response.body();
-            OutputStream out = Files.newOutputStream(Paths.get(outputPath))) {
-            in.transferTo(out);
+        Configuration hadoopConfig = spark.sparkContext().hadoopConfiguration();
+        Path hadoopPath = new Path(hdfsPath);
+        FileSystem hdfs = hadoopPath.getFileSystem(hadoopConfig);
+
+        Path parentPath = hadoopPath.getParent();
+
+        if (parentPath != null && !hdfs.exists(parentPath)) {
+            hdfs.mkdirs(parentPath);
         }
-        
+
+        try (InputStream in = response.body();
+            FSDataOutputStream out = hdfs.create(hadoopPath, true)) {
+            IOUtils.copyBytes(in, out, hadoopConfig, false);
+        }
     }
 }
