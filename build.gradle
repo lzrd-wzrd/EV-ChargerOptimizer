@@ -21,6 +21,9 @@ java {
 }
 
 dependencies {
+    // Hadoop dependencies
+    implementation 'org.apache.hadoop:hadoop-common:3.3.4'
+    
     // Spark dependencies
     implementation "org.apache.spark:spark-core_2.12:3.5.0"
     implementation "org.apache.spark:spark-sql_2.12:3.5.0"
