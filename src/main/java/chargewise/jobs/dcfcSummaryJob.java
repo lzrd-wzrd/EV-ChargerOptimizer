@@ -12,7 +12,6 @@ import static org.apache.spark.sql.functions.desc;
 
 import java.io.FileWriter;
 import java.io.IOException;
-import java.util.List;
 
 import chargewise.config.Paths;
 
