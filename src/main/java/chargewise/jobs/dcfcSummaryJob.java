@@ -19,8 +19,6 @@ import chargewise.config.Paths;
 public class dcfcSummaryJob {
      public static void run(SparkSession spark) throws IOException{
         FileWriter fw = new FileWriter(Paths.LOCAL_DEBUG_STRING , true);
-
-        System.out.println("Reading DCFC table from: " + Paths.H3_MAIN_PATH);
         Dataset<Row> dcfcH3Cells = spark.read().parquet(Paths.H3_MAIN_PATH);
 
         // Summary statistics
@@ -85,7 +83,6 @@ public class dcfcSummaryJob {
             .mode(SaveMode.Overwrite)
             .parquet(Paths.SUMMARY_H3_PATH);
 
-        System.out.println("Wrote H3 summary to: " + Paths.SUMMARY_H3_PATH);
         fw.close();
     }
 }
