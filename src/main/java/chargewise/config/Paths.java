@@ -16,4 +16,6 @@ public final class Paths {
         HDFS_BASE_STRING + "/ev/summary/dcfc_by_city";
     public static final String SUMMARY_H3_PATH = 
         HDFS_BASE_STRING + "/ev/summary/dcfc_by_h3";
+    public static final String SUMMARY_ZIP_PATH = 
+        HDFS_BASE_STRING + "/ev/summary/dcfc_by_zip";
 }

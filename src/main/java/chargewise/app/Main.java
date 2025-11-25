@@ -25,11 +25,11 @@ public class Main {
         try {
             switch(job.toLowerCase()) {
                 case "dcfc_fetch":
-                    fw.write("Starting DCFC Fetch Job\n");
+                    fw.write("Running DCFC Fetch Job...\n");
                     dcfcJob.run(spark);
                     break;
                 case "dcfc_summary":
-                    fw.write("Starting DCFC Summary Job\n");
+                    fw.write("Running DCFC Summary Job...\n");
                     dcfcSummaryJob.run(spark);
                     break;
                 default:
