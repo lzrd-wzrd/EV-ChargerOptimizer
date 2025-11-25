@@ -1,4 +1,4 @@
-package chargewise.app;
+package chargewise.jobs;
 
 import com.uber.h3core.H3Core;
 import org.apache.spark.sql.api.java.UDF2;
@@ -28,19 +28,13 @@ import static org.apache.spark.sql.functions.col;
 import static org.apache.spark.sql.functions.explode;
 import static org.apache.spark.sql.functions.callUDF;
 
+import chargewise.config.Paths;
+
 public class dcfcJob {
     private static final String NREL_ALL_STATIONS_URL =
             "https://developer.nrel.gov/api/alt-fuel-stations/v1.json";
 
     private static final String NREL_API_KEY = "6AeJGoKV5fNpQjQuPdb3oYovblfwhbLQgUDAhR5Q";
-    private static final String HDFS_BASE_STRING = 
-        "hdfs://dorado.cs.colostate.edu:20040/user/tyseef";
-    private static final String RAW_JSON_PATH = 
-        HDFS_BASE_STRING + "/ev/jsons/nrel_ev_stations.json";
-    private static final String H3_MAIN_PATH = 
-        HDFS_BASE_STRING + "/ev/h3/dcfc_stations_h3";
-    private static final String H3_DEBUG_PATH = 
-        HDFS_BASE_STRING + "/ev/h3/debug_dcfc_stations_h3";
 
     private static final int H3_RESOLUTION = 8;
 
@@ -64,11 +58,11 @@ public class dcfcJob {
                 + "&api_key=" + NREL_API_KEY;
 
         System.out.println("Calling NREL API: " + url);
-        System.out.println("Writing raw JSON to HDFS: " + RAW_JSON_PATH);
+        System.out.println("Writing raw JSON to HDFS: " + Paths.RAW_JSON_PATH);
 
-        fetchFromNrelToHDFS(url, RAW_JSON_PATH, spark);
+        fetchFromNrelToHDFS(url, Paths.RAW_JSON_PATH, spark);
 
-        Dataset<Row> raw = spark.read().json(RAW_JSON_PATH);
+        Dataset<Row> raw = spark.read().json(Paths.RAW_JSON_PATH);
 
         Column fuelStationsCol = col("fuel_stations");
         Dataset<Row> exploded = raw.select(explode(fuelStationsCol).alias("station"));
@@ -117,18 +111,18 @@ public class dcfcJob {
         // For Spark
         dcfcH3.write()
                 .mode(SaveMode.Overwrite)
-                .parquet(H3_MAIN_PATH);
+                .parquet(Paths.H3_MAIN_PATH);
         
         // For debugging
         dcfcH3.write()
                 .mode(SaveMode.Overwrite)
-                .json(H3_DEBUG_PATH);
+                .json(Paths.H3_DEBUG_PATH);
 
-        // Output to Sample.txt
+        // Output to DebugOutputs.txt
         String msg = "H3 Res: " + H3_RESOLUTION + "\n" 
                 + "CO Stations: " + dcfcCount + "\n"
                 + "CO H3 Cells: " + h3Cells + "\n";
-        try (FileWriter fw = new FileWriter("Sample.txt", true)) {
+        try (FileWriter fw = new FileWriter(Paths.LOCAL_DEBUG_STRING , true)) {
             fw.write(msg);
             fw.close();
         }
