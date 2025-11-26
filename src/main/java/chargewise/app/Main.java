@@ -6,6 +6,7 @@ import java.io.FileWriter;
 
 import chargewise.jobs.dcfcJob;
 import chargewise.jobs.dcfcSummaryJob;
+import chargewise.jobs.dcfcByScarcityJob;
 import chargewise.config.Paths;
 
 public class Main {
@@ -31,6 +32,10 @@ public class Main {
                 case "dcfc_summary":
                     fw.write("Running DCFC Summary Job...\n");
                     dcfcSummaryJob.run(spark);
+                    break;
+                case "dcfc_scarcity":
+                    fw.write("Running DCFC Scarcity Job...\n");
+                    dcfcByScarcityJob.run(spark);
                     break;
                 default:
                     fw.write("Unknown job: " + job);
