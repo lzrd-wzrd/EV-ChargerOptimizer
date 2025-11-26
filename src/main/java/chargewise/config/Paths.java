@@ -18,4 +18,8 @@ public final class Paths {
         HDFS_BASE_STRING + "/ev/summary/dcfc_by_h3";
     public static final String SUMMARY_ZIP_PATH = 
         HDFS_BASE_STRING + "/ev/summary/dcfc_by_zip";
+    public static final String DCFC_SCARCITY_PATH =
+        HDFS_BASE_STRING + "/ev/analysis/dcfc_scarcity";
+    public static final String DCFC_SCARCITY_CSV =
+        HDFS_BASE_STRING + "/ev/analysis/viz/dcfc_scarcity_csv";
 }
