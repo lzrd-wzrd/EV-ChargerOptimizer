@@ -37,6 +37,10 @@ public class Main {
                     fw.write("Running DCFC Scarcity Job...\n");
                     dcfcByScarcityJob.run(spark);
                     break;
+                case "dcfc_mapjson":
+                    fw.write("Running DCFC Map JSON Job...\n");
+                    chargewise.jobs.dcfcMapJsonJob.run(spark);
+                    break;
                 default:
                     fw.write("Unknown job: " + job);
                     System.exit(1);
