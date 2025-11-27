@@ -22,4 +22,6 @@ public final class Paths {
         HDFS_BASE_STRING + "/ev/analysis/dcfc_scarcity";
     public static final String DCFC_SCARCITY_CSV =
         HDFS_BASE_STRING + "/ev/analysis/viz/dcfc_scarcity_csv";
+    public static final String DCFC_MAPJSON_PATH = 
+        "./output/map/dcfc_stations.geojson";
 }
