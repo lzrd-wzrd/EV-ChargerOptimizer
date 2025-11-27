@@ -2,7 +2,9 @@ package chargewise.app;
 
 import org.apache.spark.sql.SparkSession;
 
+import java.io.File;
 import java.io.FileWriter;
+import java.io.IOException;
 
 import chargewise.jobs.dcfcJob;
 import chargewise.jobs.dcfcSummaryJob;
@@ -41,11 +43,34 @@ public class Main {
                     fw.write("Unknown job: " + job);
                     System.exit(1);
             }
+
+        runMap();
+
         } catch (Exception e) {
             e.printStackTrace();
         } finally {
             fw.close();
             spark.stop();
+        }
+    }
+
+    private static void runMap() {
+        String python = "python3"; 
+        String scriptPath = "src/main/java/chargewise/visualize_dcfc_map.py";
+
+        ProcessBuilder pb = new ProcessBuilder(python, scriptPath);
+
+        pb.directory(new File(System.getProperty("user.dir")));
+        pb.inheritIO();
+
+        try {
+            Process process = pb.start();
+            int exitCode = process.waitFor();
+            if (exitCode != 0) {
+                System.err.println("Python map script exited with code " + exitCode);
+            }
+        } catch (IOException | InterruptedException e) {
+            e.printStackTrace();
         }
     }
 }
