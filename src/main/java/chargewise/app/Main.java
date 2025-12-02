@@ -9,6 +9,7 @@ import java.io.IOException;
 import chargewise.jobs.dcfcJob;
 import chargewise.jobs.dcfcSummaryJob;
 import chargewise.jobs.dcfcByScarcityJob;
+import chargewise.jobs.dcfcRecommendationMapJob;
 import chargewise.config.Paths;
 
 public class Main {
@@ -42,6 +43,10 @@ public class Main {
                 case "dcfc_mapjson":
                     fw.write("Running DCFC Map JSON Job...\n");
                     chargewise.jobs.dcfcMapJsonJob.run(spark);
+                    break;
+                case "dcfc_rec_map":
+                    fw.write("Running DCFC Recommendation Map Job...\n");
+                    dcfcRecommendationMapJob.run(spark);
                     break;
                 default:
                     fw.write("Unknown job: " + job);

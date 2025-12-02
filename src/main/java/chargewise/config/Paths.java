@@ -4,7 +4,7 @@ public final class Paths {
     private Paths() {}
 
     public static final String LOCAL_DEBUG_STRING = "./output/DebugOutputs.txt";
-    public static final String HDFS_BASE_STRING = 
+    public static final String HDFS_BASE_STRING =
         "hdfs://dorado.cs.colostate.edu:20040/user/tyseef";
     public static final String RAW_JSON_PATH = 
         HDFS_BASE_STRING + "/ev/jsons/nrel_ev_stations.json";
@@ -19,9 +19,14 @@ public final class Paths {
     public static final String SUMMARY_ZIP_PATH = 
         HDFS_BASE_STRING + "/ev/summary/dcfc_by_zip";
     public static final String DCFC_SCARCITY_PATH =
-        HDFS_BASE_STRING + "/ev/analysis/dcfc_scarcity";
+        "./output/data/ev/analysis/dcfc_scarcity";
     public static final String DCFC_SCARCITY_CSV =
-        HDFS_BASE_STRING + "/ev/analysis/viz/dcfc_scarcity_csv";
-    public static final String DCFC_MAPJSON_PATH = 
+        "./output/data/ev/analysis/viz/dcfc_scarcity_csv";
+    public static final String DCFC_MAPJSON_PATH =
         "./output/map/dcfc_stations.geojson";
+    public static final String COVERAGE_GAP_PATH =
+        "./output/data/ev/analysis/coverage_gaps";
+    public static final String COVERAGE_GAP_CSV =
+        "./output/data/ev/analysis/viz/coverage_gaps_csv";
 }
+m
