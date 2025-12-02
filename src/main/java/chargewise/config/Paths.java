@@ -29,4 +29,3 @@ public final class Paths {
     public static final String COVERAGE_GAP_CSV =
         "./output/data/ev/analysis/viz/coverage_gaps_csv";
 }
-m
