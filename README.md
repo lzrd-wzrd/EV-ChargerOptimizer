@@ -16,3 +16,6 @@ From your local machine's terminal:
 
 From your local machine's web browser:
 - http://localhost:8000/map.html
+
+Lastly, on your CSU CS Lab Machine:
+- ./run.sh dcfc_rec_map

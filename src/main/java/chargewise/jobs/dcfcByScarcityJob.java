@@ -1,6 +1,7 @@
 package chargewise.jobs;
 
 import com.uber.h3core.H3Core;
+import com.uber.h3core.util.LatLng;
 import org.apache.spark.sql.*;
 import org.apache.spark.sql.types.*;
 
@@ -10,6 +11,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.HashMap;
 import java.util.ArrayList;
+import java.util.HashSet;
 
 import static org.apache.spark.sql.functions.*;
 
@@ -18,6 +20,14 @@ import chargewise.config.Paths;
 public class dcfcByScarcityJob {
     private static final int H3_CELL_NEIGHBOR_RING = 2;
     private static final long DCFC_PORT_THRESHOLD = 4;
+
+    // colorado boundaries (approx)
+    private static final double CO_MIN_LAT = 37.0;
+    private static final double CO_MAX_LAT = 41.0;
+    private static final double CO_MIN_LON = -109.0;
+    private static final double CO_MAX_LON = -102.0;
+
+    private static final int H3_RES = 8;
 
     // May move this class to a separate file if needed elsewhere later
     private static class CellSummary {
@@ -167,5 +177,150 @@ public class dcfcByScarcityJob {
             }
             fw.write("\n");
         }
+
+        // analyze all colorado cells for coverage gaps
+        System.out.println("Starting coverage gap analysis for all CO cells...");
+        analyzeAllCOCells(spark, h3Core, dcfcH3);
+    }
+
+    // generate all h3 cells for colorado and find coverage gaps
+    private static void analyzeAllCOCells(SparkSession spark, H3Core h3, Dataset<Row> stationData) throws IOException {
+        // get list of all stations with their locations
+        List<Row> stations = stationData.select("lat", "lon", "dc_fast_ports").collectAsList();
+
+        System.out.println("Generating all H3 cells for Colorado...");
+
+        // make a grid of all h3 cells in colorado
+        HashSet<String> allCells = new HashSet<>();
+
+        // just loop through colorado and get all the h3 cells
+        // using 0.05 degree steps
+        for (double lat = CO_MIN_LAT; lat <= CO_MAX_LAT; lat += 0.05) {
+            for (double lon = CO_MIN_LON; lon <= CO_MAX_LON; lon += 0.05) {
+                try {
+                    String cell = h3.latLngToCellAddress(lat, lon, H3_RES);
+                    allCells.add(cell);
+                } catch (Exception e) {
+                    continue;
+                }
+            }
+        }
+
+        System.out.println("Found " + allCells.size() + " total H3 cells in CO");
+
+        //check distance to nearest station for each cell
+        List<Row> gapRows = new ArrayList<>();
+
+        for (String cell : allCells) {
+            LatLng center = h3.cellToLatLng(cell);
+            double cellLat = center.lat;
+            double cellLon = center.lng;
+
+            //find nearest station
+            double minDist = 99999.0;
+
+            for (Row station : stations) {
+                double stationLat = station.getAs("lat");
+                double stationLon = station.getAs("lon");
+
+                // calculate distance (haversine)
+                double dist = calcDistance(cellLat, cellLon, stationLat, stationLon);
+
+                if (dist < minDist) {
+                    minDist = dist;
+                }
+            }
+
+            // mark cells that are far from chargers as coverage gaps
+            boolean isCoverageGap = minDist > 30.0;  // 30 miles
+            boolean needsCharger = minDist > 15.0;   // 15 miles
+
+            Row r = RowFactory.create(
+                cell,
+                cellLat,
+                cellLon,
+                minDist,
+                isCoverageGap,
+                needsCharger
+            );
+
+            gapRows.add(r);
+        }
+
+        // make a dataframe
+        StructType gapSchema = new StructType()
+            .add("h3_cell", DataTypes.StringType, false)
+            .add("lat", DataTypes.DoubleType, false)
+            .add("lon", DataTypes.DoubleType, false)
+            .add("distance_to_nearest_mi", DataTypes.DoubleType, false)
+            .add("is_coverage_gap", DataTypes.BooleanType, false)
+            .add("needs_charger", DataTypes.BooleanType, false);
+
+        Dataset<Row> gapDf = spark.createDataFrame(gapRows, gapSchema);
+
+        gapDf.write()
+            .mode(SaveMode.Overwrite)
+            .parquet(Paths.COVERAGE_GAP_PATH);
+
+        // also save just the bad areas
+        Dataset<Row> badAreas = gapDf.filter(col("is_coverage_gap").equalTo(true))
+            .orderBy(col("distance_to_nearest_mi").desc());
+
+        badAreas.coalesce(1).write()
+            .mode(SaveMode.Overwrite)
+            .option("header", "true")
+            .csv(Paths.COVERAGE_GAP_CSV);
+
+        // print stats
+        long totalCells = gapDf.count();
+        long gapCount = badAreas.count();
+        long needsCount = gapDf.filter(col("needs_charger").equalTo(true)).count();
+
+        System.out.println("Coverage gap analysis done!");
+        System.out.println("Total cells: " + totalCells);
+        System.out.println("Coverage gaps (>30mi): " + gapCount);
+        System.out.println("Needs charger (>15mi): " + needsCount);
+
+        // write to debug file
+        try (FileWriter fw = new FileWriter(Paths.LOCAL_DEBUG_STRING, true)) {
+            fw.write("=== COVERAGE GAP ANALYSIS ===\n");
+            fw.write("Total CO cells analyzed: " + totalCells + "\n");
+            fw.write("Coverage gaps (>30 mi): " + gapCount + "\n");
+            fw.write("Needs charger (>15 mi): " + needsCount + "\n");
+
+            // show worst areas
+            fw.write("\nTop 20 Worst Coverage Gaps\n");
+            fw.write(String.format("%-18s %-10s %-11s %-15s\n",
+                "H3 Cell", "Lat", "Lon", "Distance (mi)"));
+
+            for (Row row : badAreas.limit(20).collectAsList()) {
+                fw.write(String.format("%-18s %-10.5f %-11.5f %-15.2f\n",
+                    row.getAs("h3_cell"),
+                    row.getAs("lat"),
+                    row.getAs("lon"),
+                    row.getAs("distance_to_nearest_mi")
+                ));
+            }
+            fw.write("\n");
+        }
+    }
+
+    // calculate distance between two points in miles
+    // using haversine formula
+    private static double calcDistance(double lat1, double lon1, double lat2, double lon2) {
+        double R = 3958.8;  // earth radius in miles
+
+        double lat1Rad = Math.toRadians(lat1);
+        double lat2Rad = Math.toRadians(lat2);
+        double deltaLat = Math.toRadians(lat2 - lat1);
+        double deltaLon = Math.toRadians(lon2 - lon1);
+
+        double a = Math.sin(deltaLat / 2) * Math.sin(deltaLat / 2) +
+                   Math.cos(lat1Rad) * Math.cos(lat2Rad) *
+                   Math.sin(deltaLon / 2) * Math.sin(deltaLon / 2);
+
+        double c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+
+        return R * c;
     }
 }
