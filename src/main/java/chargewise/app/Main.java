@@ -2,11 +2,14 @@ package chargewise.app;
 
 import org.apache.spark.sql.SparkSession;
 
+import java.io.File;
 import java.io.FileWriter;
+import java.io.IOException;
 
 import chargewise.jobs.dcfcJob;
 import chargewise.jobs.dcfcSummaryJob;
 import chargewise.jobs.dcfcByScarcityJob;
+import chargewise.jobs.dcfcRecommendationMapJob;
 import chargewise.config.Paths;
 
 public class Main {
@@ -41,15 +44,42 @@ public class Main {
                     fw.write("Running DCFC Map JSON Job...\n");
                     chargewise.jobs.dcfcMapJsonJob.run(spark);
                     break;
+                case "dcfc_rec_map":
+                    fw.write("Running DCFC Recommendation Map Job...\n");
+                    dcfcRecommendationMapJob.run(spark);
+                    break;
                 default:
                     fw.write("Unknown job: " + job);
                     System.exit(1);
             }
+
+        runMap();
+
         } catch (Exception e) {
             e.printStackTrace();
         } finally {
             fw.close();
             spark.stop();
+        }
+    }
+
+    private static void runMap() {
+        String python = "python3"; 
+        String scriptPath = "src/main/java/chargewise/visualize_dcfc_map.py";
+
+        ProcessBuilder pb = new ProcessBuilder(python, scriptPath);
+
+        pb.directory(new File(System.getProperty("user.dir")));
+        pb.inheritIO();
+
+        try {
+            Process process = pb.start();
+            int exitCode = process.waitFor();
+            if (exitCode != 0) {
+                System.err.println("Python map script exited with code " + exitCode);
+            }
+        } catch (IOException | InterruptedException e) {
+            e.printStackTrace();
         }
     }
 }

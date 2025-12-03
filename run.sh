@@ -34,10 +34,20 @@ spark-submit \
   --packages com.uber:h3:4.3.2 \
   build/libs/chargewise.jar "$JOB"
 
+# To create and open map file
+# python3 src/main/java/chargewise/visualize_dcfc_map.py
+
 # Use this block to run locally, for testing if needed
 # spark-submit \
 #   --class chargewise.app.Main \
 #   --master "local[*]" \
 #   --driver-memory 4g \
 #   --packages com.uber:h3:4.3.2 \
-#   build/libs/chargewise.jar
+#   build/libs/chargewise.jar "dcfc_fetch"
+
+#   spark-submit \
+#   --class chargewise.app.Main \
+#   --master spark://dorado.cs.colostate.edu:20042 \
+#   --driver-memory 4g \
+#   --packages com.uber:h3:4.3.2 \
+#   build/libs/chargewise.jar "dcfc_fetch"
