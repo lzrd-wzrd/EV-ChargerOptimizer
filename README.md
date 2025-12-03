@@ -2,6 +2,7 @@
 This repository is for development of our identified problem of finding optimal placements for DC fast-charging (DCFC) stations with ever growing demand for EV cars.
 
 ## Steps for Map Visualization Currently
+- *When opening a new terminal, run: module load courses/cs455
 ### From a CSU CS Lab Machine:
 - ./run.sh dcfc_mapjson<br>
 - This puts a .geojson file on the CSU machine.

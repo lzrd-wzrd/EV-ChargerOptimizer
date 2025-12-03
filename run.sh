@@ -29,7 +29,7 @@ gradlew clean build
 # Use this block to run a dcfc_summary job on dorado
 spark-submit \
   --class chargewise.app.Main \
-  --master spark://dorado.cs.colostate.edu:20042 \
+  --master local[*] \
   --driver-memory 4g \
   --packages com.uber:h3:4.3.2 \
   build/libs/chargewise.jar "$JOB"
