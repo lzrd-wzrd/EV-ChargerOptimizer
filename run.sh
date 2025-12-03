@@ -15,7 +15,8 @@ else
   echo "Local file does not exist: $OUTPUT"
 fi
 
-gradle clean build
+gradlew clean build
+# gradle clean build
 
 # Use this block to run a dcfc_fetch job on dorado
 # spark-submit \
