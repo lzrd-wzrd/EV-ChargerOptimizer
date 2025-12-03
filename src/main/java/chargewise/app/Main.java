@@ -53,7 +53,7 @@ public class Main {
                     System.exit(1);
             }
 
-        runMap();
+        // runMap();
 
         } catch (Exception e) {
             e.printStackTrace();
